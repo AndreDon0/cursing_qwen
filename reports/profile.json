@@ -1,0 +1,346 @@
+{
+  "klamas": {
+    "all": {
+      "n": 347527,
+      "blank": 13583,
+      "ru": 328425,
+      "mat": 29400,
+      "ru_mat": 29090,
+      "ru_rough_only": 20012,
+      "contacts": 52281,
+      "norm_types": 324260,
+      "p10": 16.0,
+      "median": 53.0,
+      "p90": 242.0,
+      "p99": 1167.0,
+      "longest": 17656,
+      "one_word": 4793
+    },
+    "nulls": {
+      "text": 0,
+      "label": 0,
+      "split": 0,
+      "norm": 0,
+      "chars": 0,
+      "ru": 0,
+      "mat": 0,
+      "rough": 0,
+      "contact": 0,
+      "words": 0
+    },
+    "crosstab": [
+      {
+        "label": 0,
+        "mat": false,
+        "len": 272490
+      },
+      {
+        "label": 0,
+        "mat": true,
+        "len": 998
+      },
+      {
+        "label": 1,
+        "mat": false,
+        "len": 45637
+      },
+      {
+        "label": 1,
+        "mat": true,
+        "len": 28402
+      }
+    ],
+    "crosstab_ru": [
+      {
+        "label": 0,
+        "mat": false,
+        "len": 256074
+      },
+      {
+        "label": 0,
+        "mat": true,
+        "len": 989
+      },
+      {
+        "label": 1,
+        "mat": false,
+        "len": 43261
+      },
+      {
+        "label": 1,
+        "mat": true,
+        "len": 28101
+      }
+    ],
+    "blanks_by_label": [
+      {
+        "label": 0,
+        "len": 11671
+      },
+      {
+        "label": 1,
+        "len": 1912
+      }
+    ],
+    "norm_overlap": 1846,
+    "conflicts": 62,
+    "by_split": [
+      {
+        "split": "test",
+        "label": 0,
+        "mat": false,
+        "len": 54451
+      },
+      {
+        "split": "test",
+        "label": 0,
+        "mat": true,
+        "len": 193
+      },
+      {
+        "split": "test",
+        "label": 1,
+        "mat": false,
+        "len": 9180
+      },
+      {
+        "split": "test",
+        "label": 1,
+        "mat": true,
+        "len": 5682
+      },
+      {
+        "split": "train",
+        "label": 0,
+        "mat": false,
+        "len": 218039
+      },
+      {
+        "split": "train",
+        "label": 0,
+        "mat": true,
+        "len": 805
+      },
+      {
+        "split": "train",
+        "label": 1,
+        "mat": false,
+        "len": 36457
+      },
+      {
+        "split": "train",
+        "label": 1,
+        "mat": true,
+        "len": 22720
+      }
+    ]
+  },
+  "yasp": {
+    "all": {
+      "n": 1439488,
+      "blank": 217,
+      "ru": 77619,
+      "mat": 12631,
+      "ru_mat": 12609,
+      "ru_rough_only": 4041,
+      "contacts": 2301,
+      "norm_types": 644095,
+      "p10": 2.0,
+      "median": 7.0,
+      "p90": 23.0,
+      "p99": 48.0,
+      "longest": 127,
+      "one_word": 589475
+    },
+    "ru": {
+      "n": 77619,
+      "blank": 0,
+      "ru": 77619,
+      "mat": 12609,
+      "ru_mat": 12609,
+      "ru_rough_only": 4041,
+      "contacts": 51,
+      "norm_types": 54390,
+      "p10": 4.0,
+      "median": 11.0,
+      "p90": 25.0,
+      "p99": 47.0,
+      "longest": 75,
+      "one_word": 26550
+    },
+    "ru_mat": {
+      "n": 12609,
+      "blank": 0,
+      "ru": 12609,
+      "mat": 12609,
+      "ru_mat": 12609,
+      "ru_rough_only": 0,
+      "contacts": 10,
+      "norm_types": 9080,
+      "p10": 5.0,
+      "median": 13.0,
+      "p90": 30.0,
+      "p99": 55.0,
+      "longest": 73,
+      "one_word": 2706
+    },
+    "families": {
+      "blya": 1674,
+      "pizd": 1505,
+      "hui": 4029,
+      "eb": 5904
+    },
+    "match_stats": {
+      "n": 49772,
+      "any_ru": 10165,
+      "any_ru_mat": 5187,
+      "single_player": 616,
+      "single_message": 391,
+      "median": 21.0,
+      "p95": 81.0,
+      "longest": 449
+    },
+    "phase": [
+      {
+        "phase": "0-10",
+        "n": 155601,
+        "ru": 8713,
+        "ru_mat": 1509
+      },
+      {
+        "phase": "10-20",
+        "n": 194230,
+        "ru": 12444,
+        "ru_mat": 2176
+      },
+      {
+        "phase": "20-30",
+        "n": 305744,
+        "ru": 17794,
+        "ru_mat": 2998
+      },
+      {
+        "phase": "30-40",
+        "n": 353507,
+        "ru": 18403,
+        "ru_mat": 2891
+      },
+      {
+        "phase": "40+",
+        "n": 352501,
+        "ru": 16686,
+        "ru_mat": 2490
+      },
+      {
+        "phase": "before",
+        "n": 77905,
+        "ru": 3579,
+        "ru_mat": 545
+      }
+    ]
+  },
+  "gosu": {
+    "all": {
+      "n": 21659448,
+      "blank": 5727,
+      "ru": 6806550,
+      "mat": 1119139,
+      "ru_mat": 1117692,
+      "ru_rough_only": 264832,
+      "contacts": 33594,
+      "norm_types": 7782466,
+      "p10": 2.0,
+      "median": 7.0,
+      "p90": 22.0,
+      "p99": 46.0,
+      "longest": 127,
+      "one_word": 9173852
+    },
+    "ru": {
+      "n": 6806550,
+      "blank": 0,
+      "ru": 6806550,
+      "mat": 1117692,
+      "ru_mat": 1117692,
+      "ru_rough_only": 264832,
+      "contacts": 4267,
+      "norm_types": 3258591,
+      "p10": 4.0,
+      "median": 11.0,
+      "p90": 25.0,
+      "p99": 47.0,
+      "longest": 123,
+      "one_word": 2333482
+    },
+    "ru_mat": {
+      "n": 1117692,
+      "blank": 0,
+      "ru": 1117692,
+      "mat": 1117692,
+      "ru_mat": 1117692,
+      "ru_rough_only": 0,
+      "contacts": 348,
+      "norm_types": 588058,
+      "p10": 5.0,
+      "median": 14.0,
+      "p90": 30.0,
+      "p99": 55.0,
+      "longest": 119,
+      "one_word": 235320
+    },
+    "families": {
+      "blya": 147625,
+      "pizd": 128102,
+      "hui": 359979,
+      "eb": 523834
+    },
+    "match_stats": {
+      "n": 978822,
+      "any_ru": 495457,
+      "any_ru_mat": 305266,
+      "single_player": 50917,
+      "single_message": 29644,
+      "median": 14.0,
+      "p95": 70.0,
+      "longest": 1855
+    },
+    "phase": [
+      {
+        "phase": "0-10",
+        "n": 2877478,
+        "ru": 955371,
+        "ru_mat": 164659
+      },
+      {
+        "phase": "10-20",
+        "n": 3725669,
+        "ru": 1288882,
+        "ru_mat": 227775
+      },
+      {
+        "phase": "20-30",
+        "n": 5083629,
+        "ru": 1671063,
+        "ru_mat": 276831
+      },
+      {
+        "phase": "30-40",
+        "n": 4614180,
+        "ru": 1374213,
+        "ru_mat": 219250
+      },
+      {
+        "phase": "40+",
+        "n": 3507725,
+        "ru": 916070,
+        "ru_mat": 142200
+      },
+      {
+        "phase": "before",
+        "n": 1850767,
+        "ru": 600951,
+        "ru_mat": 86977
+      }
+    ]
+  }
+}

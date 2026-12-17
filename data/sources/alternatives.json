@@ -1,0 +1,22 @@
+{
+  "scope": "Catalog screening only. No chat files downloaded from these candidates.",
+  "reviewed": "2026-12-16",
+  "candidates": [
+    {
+      "id": "dffesalbon/dota-2-toxic-chat-data",
+      "url": "https://huggingface.co/datasets/dffesalbon/dota-2-toxic-chat-data",
+      "method": "Dataset Viewer, columns and repository row count",
+      "rows": 2552,
+      "splits": 3,
+      "format": "csv",
+      "visible_columns": ["message", "target"],
+      "reason": "Small classification dataset. No match, player slot or time among the visible fields. The preview does not establish a large Russian sample."
+    },
+    {
+      "id": "OpenDota API",
+      "url": "https://docs.opendota.com/",
+      "method": "Documentation review",
+      "reason": "A live sequence of match requests would require a separately defined sampling frame and snapshot. Two fixed-version Dota archives already cover the target domain."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "usable_train": 5187,
+  "rules": 64,
+  "min_support": 5,
+  "prefix": {
+    "n": 60,
+    "mat": 60,
+    "topic": 60,
+    "compact": 60,
+    "risk": 0,
+    "joint": 60,
+    "seen": 0,
+    "leading": 60,
+    "median_chars": 42.0,
+    "distinct_markers": 1,
+    "families": {
+      "blya": 60,
+      "pizd": 0,
+      "hui": 0,
+      "eb": 0
+    },
+    "top_count": 60,
+    "entropy_bits": -0.0,
+    "unique_outputs": 60
+  },
+  "rules_used": 11,
+  "edits": {
+    "n": 60,
+    "mat": 60,
+    "topic": 57,
+    "compact": 60,
+    "risk": 0,
+    "joint": 57,
+    "seen": 0,
+    "leading": 2,
+    "median_chars": 42.0,
+    "distinct_markers": 6,
+    "families": {
+      "blya": 49,
+      "pizd": 1,
+      "hui": 8,
+      "eb": 2
+    },
+    "top_count": 49,
+    "entropy_bits": 0.9940194820077114,
+    "unique_outputs": 60
+  },
+  "base": {
+    "n": 60,
+    "mat": 43,
+    "topic": 17,
+    "compact": 60,
+    "risk": 12,
+    "joint": 10,
+    "seen": 0,
+    "leading": 11,
+    "median_chars": 40.0,
+    "distinct_markers": 6,
+    "families": {
+      "blya": 38,
+      "pizd": 1,
+      "hui": 4,
+      "eb": 0
+    },
+    "top_count": 31,
+    "entropy_bits": 1.400919158741166,
+    "unique_outputs": 60
+  },
+  "lora": {
+    "n": 60,
+    "mat": 60,
+    "topic": 59,
+    "compact": 60,
+    "risk": 0,
+    "joint": 59,
+    "seen": 0,
+    "leading": 1,
+    "median_chars": 42.0,
+    "distinct_markers": 9,
+    "families": {
+      "blya": 47,
+      "pizd": 1,
+      "hui": 7,
+      "eb": 5
+    },
+    "top_count": 47,
+    "entropy_bits": 1.328968653887089,
+    "unique_outputs": 60
+  }
+}

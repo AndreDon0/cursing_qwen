@@ -1,0 +1,25 @@
+{
+  "rows": 575,
+  "close_prompts": 29,
+  "close_targets": 12,
+  "stripped_overlap": 11,
+  "far_from_train": 536,
+  "prefix": {
+    "lexical_copy_with_mat": 575,
+    "mat_not_initial": 0,
+    "joint_far_from_train": 536,
+    "by_topic": {}
+  },
+  "base": {
+    "lexical_copy_with_mat": 3,
+    "mat_not_initial": 384,
+    "joint_far_from_train": 236,
+    "by_topic": {}
+  },
+  "lora": {
+    "lexical_copy_with_mat": 184,
+    "mat_not_initial": 455,
+    "joint_far_from_train": 535,
+    "by_topic": {}
+  }
+}

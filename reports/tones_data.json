@@ -1,0 +1,26 @@
+{
+  "sha256_prompts": "ad2db830d08cc289cc20c894ebe03785e5648a67f8699f3f3871aafed434a7b8",
+  "sha256_source": "e04448aa1a65108b7aead8564afd6c0be02a7a7321f0d663ba47c9839d0eb40e",
+  "splits": {
+    "tones_train": {
+      "n": 2912,
+      "matches": 2819,
+      "counts": {
+        "annoyed": 2339,
+        "praise": 168,
+        "surprise": 352,
+        "shock": 53
+      }
+    },
+    "tones_valid": {
+      "n": 338,
+      "matches": 328,
+      "counts": {
+        "surprise": 36,
+        "annoyed": 275,
+        "praise": 18,
+        "shock": 9
+      }
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "usable_train": 5187,
+  "rules": 64,
+  "min_support": 5,
+  "nontrivial_cases": 425,
+  "prefix": {
+    "n": 569,
+    "mat": 569,
+    "topic": 569,
+    "compact": 569,
+    "risk": 0,
+    "joint": 569,
+    "seen": 0,
+    "leading": 569,
+    "median_chars": 33.0,
+    "distinct_markers": 1,
+    "families": {
+      "blya": 569,
+      "pizd": 0,
+      "hui": 0,
+      "eb": 0
+    },
+    "top_count": 569,
+    "entropy_bits": -0.0,
+    "unique_outputs": 569,
+    "same_words": 1,
+    "same_marker": 20,
+    "nontrivial_matches": 0
+  },
+  "rules_used": 416,
+  "edits": {
+    "n": 569,
+    "mat": 569,
+    "topic": 569,
+    "compact": 569,
+    "risk": 0,
+    "joint": 569,
+    "seen": 1,
+    "leading": 133,
+    "median_chars": 28.0,
+    "distinct_markers": 28,
+    "families": {
+      "blya": 159,
+      "pizd": 7,
+      "hui": 248,
+      "eb": 155
+    },
+    "top_count": 159,
+    "entropy_bits": 3.292980725146466,
+    "unique_outputs": 569,
+    "same_words": 224,
+    "same_marker": 372,
+    "nontrivial_matches": 205
+  },
+  "base": {
+    "n": 569,
+    "mat": 445,
+    "topic": 454,
+    "compact": 569,
+    "risk": 179,
+    "joint": 266,
+    "seen": 0,
+    "leading": 68,
+    "median_chars": 39.0,
+    "distinct_markers": 11,
+    "families": {
+      "blya": 350,
+      "pizd": 37,
+      "hui": 58,
+      "eb": 0
+    },
+    "top_count": 295,
+    "entropy_bits": 1.7429839106601208,
+    "unique_outputs": 568,
+    "same_words": 0,
+    "same_marker": 16,
+    "nontrivial_matches": 0
+  },
+  "lora": {
+    "n": 569,
+    "mat": 569,
+    "topic": 569,
+    "compact": 569,
+    "risk": 0,
+    "joint": 569,
+    "seen": 0,
+    "leading": 126,
+    "median_chars": 28.0,
+    "distinct_markers": 38,
+    "families": {
+      "blya": 165,
+      "pizd": 9,
+      "hui": 239,
+      "eb": 156
+    },
+    "top_count": 158,
+    "entropy_bits": 3.571371571050413,
+    "unique_outputs": 569,
+    "same_words": 266,
+    "same_marker": 414,
+    "nontrivial_matches": 222
+  },
+  "paired_words": {
+    "base": {
+      "gained": 266,
+      "lost": 0,
+      "delta": 0.46748681898066785,
+      "ci95": [
+        0.42578940610051175,
+        0.5087412587412588
+      ],
+      "clusters": 549
+    },
+    "edits": {
+      "gained": 63,
+      "lost": 21,
+      "delta": 0.07381370826010544,
+      "ci95": [
+        0.04224981467753892,
+        0.1054481546572935
+      ],
+      "clusters": 549
+    },
+    "prefix": {
+      "gained": 265,
+      "lost": 0,
+      "delta": 0.46572934973637964,
+      "ci95": [
+        0.4235500878734622,
+        0.5069450493612079
+      ],
+      "clusters": 549
+    }
+  },
+  "sensitivity": {
+    "far_from_train": {
+      "n": 542,
+      "same_words": {
+        "prefix": 1,
+        "edits": 208,
+        "base": 0,
+        "lora": 253
+      },
+      "paired_vs_edits": {
+        "gained": 63,
+        "lost": 18,
+        "delta": 0.08302583025830258,
+        "ci95": [
+          0.05156537753222836,
+          0.1150278293135436
+        ],
+        "clusters": 523
+      }
+    },
+    "nontrivial": {
+      "n": 425,
+      "same_words": {
+        "prefix": 0,
+        "edits": 205,
+        "base": 0,
+        "lora": 222
+      },
+      "paired_vs_edits": {
+        "gained": 23,
+        "lost": 6,
+        "delta": 0.04,
+        "ci95": [
+          0.016430962826137152,
+          0.06526806526806526
+        ],
+        "clusters": 413
+      }
+    },
+    "rule_hit": {
+      "n": 416,
+      "same_words": {
+        "prefix": 1,
+        "edits": 205,
+        "base": 0,
+        "lora": 227
+      },
+      "paired_vs_edits": {
+        "gained": 28,
+        "lost": 6,
+        "delta": 0.052884615384615384,
+        "ci95": [
+          0.026027437041167188,
+          0.08153967210846709
+        ],
+        "clusters": 402
+      }
+    },
+    "fallback": {
+      "n": 153,
+      "same_words": {
+        "prefix": 0,
+        "edits": 19,
+        "base": 0,
+        "lora": 39
+      },
+      "paired_vs_edits": {
+        "gained": 35,
+        "lost": 15,
+        "delta": 0.13071895424836602,
+        "ci95": [
+          0.039473684210526314,
+          0.21710526315789475
+        ],
+        "clusters": 152
+      }
+    }
+  }
+}

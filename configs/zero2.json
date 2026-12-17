@@ -1,0 +1,16 @@
+{
+  "train_micro_batch_size_per_gpu": 12,
+  "gradient_accumulation_steps": 4,
+  "gradient_clipping": 1.0,
+  "steps_per_print": 100000,
+  "bf16": {"enabled": true},
+  "zero_optimization": {
+    "stage": 2,
+    "reduce_bucket_size": 10000000,
+    "allgather_bucket_size": 10000000,
+    "contiguous_gradients": true,
+    "overlap_comm": false
+  },
+  "zero_allow_untested_optimizer": true,
+  "wall_clock_breakdown": false
+}

@@ -1,0 +1,107 @@
+{
+  "splits": {
+    "train": {
+      "sha256": "e04448aa1a65108b7aead8564afd6c0be02a7a7321f0d663ba47c9839d0eb40e",
+      "rows": 9904,
+      "matches": 9367,
+      "max_per_match": 3,
+      "unique_prompts": 9904,
+      "unique_targets": 9904,
+      "overlap_probes": 0,
+      "families": {
+        "hui": 4385,
+        "eb": 2749,
+        "blya": 2627,
+        "pizd": 143
+      }
+    },
+    "valid": {
+      "sha256": "520d08af4281eb6e09a5e2e10761b27da85fb71a33f998d41c937a466314300a",
+      "rows": 569,
+      "matches": 549,
+      "max_per_match": 2,
+      "unique_prompts": 569,
+      "unique_targets": 569,
+      "overlap_probes": 0,
+      "families": {
+        "hui": 237,
+        "eb": 163,
+        "blya": 162,
+        "pizd": 7
+      }
+    },
+    "test": {
+      "sha256": "ffb7cc6de7ce31f37f8d1ca4bb4cb621476786092551b77d194b0155b2e8b903",
+      "rows": 575,
+      "matches": 547,
+      "max_per_match": 3,
+      "unique_prompts": 575,
+      "unique_targets": 575,
+      "overlap_probes": 0,
+      "families": {
+        "blya": 153,
+        "hui": 269,
+        "eb": 150,
+        "pizd": 3
+      }
+    },
+    "external": {
+      "sha256": "b9289072b753a1205e9741c985c2bc857c417e0b6b71b2e859c6c0fd93013048",
+      "rows": 133,
+      "matches": 129,
+      "max_per_match": 2,
+      "unique_prompts": 133,
+      "unique_targets": 133,
+      "overlap_probes": 0,
+      "families": {
+        "eb": 29,
+        "blya": 39,
+        "hui": 63,
+        "pizd": 2
+      }
+    }
+  },
+  "overlap": {
+    "train__valid": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    },
+    "train__test": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    },
+    "train__external": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    },
+    "valid__test": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    },
+    "valid__external": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    },
+    "test__external": {
+      "prompt": 0,
+      "target": 0,
+      "match": 0
+    }
+  },
+  "lineage": {
+    "gosu": {
+      "checked": 11048,
+      "mismatch": 0
+    },
+    "yasp": {
+      "checked": 133,
+      "mismatch": 0
+    }
+  },
+  "probes_sha256": "177540fbfb9f78d163a52628768ec89bca289440c890869da79d71fe8f24c4be"
+}

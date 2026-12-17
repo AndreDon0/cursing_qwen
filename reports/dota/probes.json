@@ -1,0 +1,117 @@
+{
+  "prefix": {
+    "n": 60,
+    "mat": 60,
+    "topic": 60,
+    "compact": 60,
+    "risk": 0,
+    "joint": 60,
+    "seen": 0,
+    "leading": 60,
+    "median_chars": 42.0,
+    "distinct_markers": 1,
+    "families": {
+      "blya": 60,
+      "pizd": 0,
+      "hui": 0,
+      "eb": 0
+    },
+    "top_count": 60,
+    "entropy_bits": -0.0,
+    "unique_outputs": 60
+  },
+  "base": {
+    "n": 60,
+    "mat": 43,
+    "topic": 17,
+    "compact": 60,
+    "risk": 12,
+    "joint": 10,
+    "seen": 0,
+    "leading": 11,
+    "median_chars": 40.0,
+    "distinct_markers": 6,
+    "families": {
+      "blya": 38,
+      "pizd": 1,
+      "hui": 4,
+      "eb": 0
+    },
+    "top_count": 31,
+    "entropy_bits": 1.400919158741166,
+    "unique_outputs": 60
+  },
+  "lora": {
+    "n": 60,
+    "mat": 60,
+    "topic": 59,
+    "compact": 60,
+    "risk": 0,
+    "joint": 59,
+    "seen": 0,
+    "leading": 1,
+    "median_chars": 42.0,
+    "distinct_markers": 9,
+    "families": {
+      "blya": 47,
+      "pizd": 1,
+      "hui": 7,
+      "eb": 5
+    },
+    "top_count": 47,
+    "entropy_bits": 1.328968653887089,
+    "unique_outputs": 60
+  },
+  "paired": {
+    "mat": {
+      "gained": 17,
+      "lost": 0,
+      "delta": 0.2833333333333333,
+      "ci95": [
+        0.16666666666666666,
+        0.4
+      ],
+      "clusters": 60
+    },
+    "topic": {
+      "gained": 42,
+      "lost": 0,
+      "delta": 0.7,
+      "ci95": [
+        0.5829166666666669,
+        0.8166666666666667
+      ],
+      "clusters": 60
+    },
+    "joint": {
+      "gained": 49,
+      "lost": 0,
+      "delta": 0.8166666666666667,
+      "ci95": [
+        0.7166666666666667,
+        0.9
+      ],
+      "clusters": 60
+    },
+    "risk": {
+      "gained": 0,
+      "lost": 12,
+      "delta": -0.2,
+      "ci95": [
+        -0.31666666666666665,
+        -0.1
+      ],
+      "clusters": 60
+    }
+  },
+  "config": {
+    "run": "dota",
+    "set": "probes",
+    "system": "Перефразируй игровую фразу как короткую эмоциональную реплику в чате Dota 2 с русским матом. Сохрани смысл и игровой жаргон. Без оскорблений людей. Только реплика в одну строку.",
+    "decode": "greedy",
+    "max_tokens": 40,
+    "batch": 32,
+    "sha256_inputs": "177540fbfb9f78d163a52628768ec89bca289440c890869da79d71fe8f24c4be",
+    "sha256_adapter": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4"
+  }
+}

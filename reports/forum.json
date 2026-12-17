@@ -1,0 +1,63 @@
+{
+  "posts": 6907622,
+  "with_comments": 6290658,
+  "comments": 153708150,
+  "null_text": 5657391,
+  "unique_posts": 6907622,
+  "n": 153708150,
+  "unique_comments": 153708150,
+  "blank": 5657393,
+  "ru": 142745080,
+  "mat": 8878672,
+  "ru_mat": 8824697,
+  "resolved": 101789229,
+  "other_authors": 100796385,
+  "ru_pairs": 90410313,
+  "ru_pairs_mat": 5515018,
+  "median_chars": 59.0,
+  "p90_chars": 261,
+  "relations": [
+    {
+      "relation": 0,
+      "n": 51918791
+    },
+    {
+      "relation": 1,
+      "n": 130
+    },
+    {
+      "relation": 2,
+      "n": 28638
+    },
+    {
+      "relation": 4,
+      "n": 964206
+    },
+    {
+      "relation": 5,
+      "n": 100796385
+    }
+  ],
+  "contingency": [
+    {
+      "parent_mat": false,
+      "mat": false,
+      "n": 79102716
+    },
+    {
+      "parent_mat": false,
+      "mat": true,
+      "n": 4219198
+    },
+    {
+      "parent_mat": true,
+      "mat": false,
+      "n": 5792579
+    },
+    {
+      "parent_mat": true,
+      "mat": true,
+      "n": 1295820
+    }
+  ]
+}

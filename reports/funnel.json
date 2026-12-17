@@ -1,0 +1,54 @@
+{
+  "gosu": {
+    "messages": 21659448,
+    "ru": 6806550,
+    "mat": 1117692,
+    "quality": 362600,
+    "no_personal_markers": 165771,
+    "expressive": 87696,
+    "game": 34708,
+    "allowed_marker": 34708,
+    "unique": 33655,
+    "capped": 33428,
+    "by_split": [
+      {
+        "split": "test",
+        "len": 1704
+      },
+      {
+        "split": "train",
+        "len": 30096
+      },
+      {
+        "split": "valid",
+        "len": 1628
+      }
+    ]
+  },
+  "yasp": {
+    "messages": 1439488,
+    "ru": 77619,
+    "mat": 12609,
+    "quality": 3855,
+    "no_personal_markers": 1787,
+    "expressive": 950,
+    "game": 400,
+    "allowed_marker": 400,
+    "unique": 400,
+    "capped": 399,
+    "by_split": [
+      {
+        "split": "test",
+        "len": 21
+      },
+      {
+        "split": "train",
+        "len": 359
+      },
+      {
+        "split": "valid",
+        "len": 19
+      }
+    ]
+  }
+}

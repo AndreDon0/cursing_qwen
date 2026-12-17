@@ -1,0 +1,72 @@
+{
+  "url": "http://127.0.0.1:13021/d/dota-tones-ru/chat-gorit-obuchenie-tones?from=1797407678000&to=1797408054000&kiosk&theme=dark",
+  "uid": "dota-tones-ru",
+  "panels": 8,
+  "from_utc_s": 1797407678,
+  "to_utc_s": 1797408054,
+  "metrics": {
+    "loss": {
+      "samples": 185,
+      "distinct": 172,
+      "last": 0.06950509058286065,
+      "first_utc_s": 1797407684.822,
+      "last_utc_s": 1797408052.822
+    },
+    "val_loss": {
+      "samples": 186,
+      "distinct": 7,
+      "last": 0.17307736668975568,
+      "first_utc_s": 1797407682.822,
+      "last_utc_s": 1797408052.822
+    },
+    "step": {
+      "samples": 186,
+      "distinct": 173,
+      "last": 183.0,
+      "first_utc_s": 1797407682.822,
+      "last_utc_s": 1797408052.822
+    },
+    "learning_rate": {
+      "samples": 185,
+      "distinct": 172,
+      "last": 1.2e-05,
+      "first_utc_s": 1797407684.822,
+      "last_utc_s": 1797408052.822
+    },
+    "grad_norm": {
+      "samples": 185,
+      "distinct": 172,
+      "last": 0.40240445733070374,
+      "first_utc_s": 1797407684.822,
+      "last_utc_s": 1797408052.822
+    },
+    "tokens_per_second": {
+      "samples": 185,
+      "distinct": 172,
+      "last": 3289.1101586273994,
+      "first_utc_s": 1797407684.822,
+      "last_utc_s": 1797408052.822
+    },
+    "peak_bytes": {
+      "samples": 186,
+      "distinct": 14,
+      "last": 10240537088.0,
+      "first_utc_s": 1797407682.822,
+      "last_utc_s": 1797408052.822
+    },
+    "examples": {
+      "samples": 186,
+      "distinct": 173,
+      "last": 8736.0,
+      "first_utc_s": 1797407682.822,
+      "last_utc_s": 1797408052.822
+    },
+    "epoch": {
+      "samples": 185,
+      "distinct": 172,
+      "last": 3.0,
+      "first_utc_s": 1797407684.822,
+      "last_utc_s": 1797408052.822
+    }
+  }
+}

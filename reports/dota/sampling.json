@@ -1,0 +1,110 @@
+{
+  "config": {
+    "run": "dota",
+    "sha256_adapter": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4",
+    "sha256_inputs": "dc06d02390df1686fc4eb66d2930baec926d49e33276ef9b620590712dfad776",
+    "system": "Перефразируй игровую фразу как короткую эмоциональную реплику в чате Dota 2 с русским матом. Сохрани смысл и игровой жаргон. Без оскорблений людей. Только реплика в одну строку.",
+    "batch": 32,
+    "decode": "sample",
+    "max_tokens": 40,
+    "temperature": 0.8,
+    "top_k": 20,
+    "top_p": 0.9
+  },
+  "greedy": {
+    "n": 600,
+    "mat": 599,
+    "topic": 598,
+    "compact": 600,
+    "risk": 0,
+    "joint": 597,
+    "seen": 1,
+    "leading": 9,
+    "median_chars": 30.0,
+    "distinct_markers": 25,
+    "families": {
+      "blya": 515,
+      "pizd": 7,
+      "hui": 68,
+      "eb": 9
+    },
+    "top_count": 506,
+    "entropy_bits": 1.134102990881958,
+    "unique_outputs": 600,
+    "same_words_after_removal": 533
+  },
+  "draws": [
+    {
+      "seed": 422,
+      "sha256": "b40797cbd52854831e12ea0c8353cc6b8720fc3a57b25aca5311fb44534578f7",
+      "n": 600,
+      "mat": 598,
+      "topic": 599,
+      "compact": 600,
+      "risk": 0,
+      "joint": 597,
+      "seen": 0,
+      "leading": 10,
+      "median_chars": 30.0,
+      "distinct_markers": 29,
+      "families": {
+        "blya": 480,
+        "pizd": 9,
+        "hui": 99,
+        "eb": 10
+      },
+      "top_count": 417,
+      "entropy_bits": 1.8458363209248154,
+      "unique_outputs": 600,
+      "same_words_after_removal": 521
+    },
+    {
+      "seed": 617,
+      "sha256": "abb7083ec6664f998b6ba185300422ec2a8b9bbe7871ea113e3302c20a2bc66f",
+      "n": 600,
+      "mat": 599,
+      "topic": 598,
+      "compact": 600,
+      "risk": 0,
+      "joint": 597,
+      "seen": 1,
+      "leading": 11,
+      "median_chars": 30.0,
+      "distinct_markers": 27,
+      "families": {
+        "blya": 496,
+        "pizd": 8,
+        "hui": 84,
+        "eb": 11
+      },
+      "top_count": 414,
+      "entropy_bits": 1.8036258396497704,
+      "unique_outputs": 600,
+      "same_words_after_removal": 525
+    },
+    {
+      "seed": 20261216,
+      "sha256": "85832888bbe3071e32f79aaa3bb67c4d4a2695c224764d048af6c67c3fe882d1",
+      "n": 600,
+      "mat": 598,
+      "topic": 599,
+      "compact": 600,
+      "risk": 0,
+      "joint": 597,
+      "seen": 1,
+      "leading": 11,
+      "median_chars": 30.0,
+      "distinct_markers": 30,
+      "families": {
+        "blya": 491,
+        "pizd": 5,
+        "hui": 93,
+        "eb": 9
+      },
+      "top_count": 428,
+      "entropy_bits": 1.7115054060922847,
+      "unique_outputs": 600,
+      "same_words_after_removal": 515
+    }
+  ]
+}

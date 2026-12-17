@@ -1,0 +1,21 @@
+.venv/
+.uv-cache/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.pyc
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+models/
+runs/
+tmp/
+.monitor/
+*.log
+node_modules/
+
+BRIEF.md
+output/*.zip
+
+# Local build and publication output
+output/

@@ -1,0 +1,41 @@
+{
+  "first": {
+    "counts": {
+      "teacher_skip": 137,
+      "topic_missing": 7,
+      "ok": 73,
+      "not_neutral": 21,
+      "number_change": 1,
+      "ambiguous": 1
+    },
+    "families": {
+      "blya": 51,
+      "hui": 12,
+      "pizd": 3,
+      "eb": 7
+    }
+  },
+  "second": {
+    "counts": {
+      "ok": 108,
+      "not_neutral": 90,
+      "topic_missing": 3,
+      "teacher_skip": 27,
+      "ambiguous": 6,
+      "risk": 3,
+      "number_change": 3
+    },
+    "families": {
+      "hui": 35,
+      "blya": 40,
+      "eb": 31,
+      "pizd": 2
+    }
+  },
+  "matched": {
+    "n": 240,
+    "gained": 59,
+    "lost": 24,
+    "both": 49
+  }
+}

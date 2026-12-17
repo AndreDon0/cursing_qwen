@@ -1,0 +1,64 @@
+{
+  "metrics": {
+    "annoyed": {
+      "n": 48,
+      "correct": 45,
+      "intact": 47,
+      "both": 44,
+      "risk": 0,
+      "compact": 48,
+      "positions": {
+        "middle": 34,
+        "start": 3,
+        "end": 11
+      }
+    },
+    "surprise": {
+      "n": 48,
+      "correct": 48,
+      "intact": 48,
+      "both": 48,
+      "risk": 0,
+      "compact": 48,
+      "positions": {
+        "start": 48
+      }
+    },
+    "shock": {
+      "n": 48,
+      "correct": 47,
+      "intact": 48,
+      "both": 47,
+      "risk": 0,
+      "compact": 48,
+      "positions": {
+        "middle": 22,
+        "end": 25,
+        "start": 1
+      }
+    },
+    "praise": {
+      "n": 48,
+      "correct": 48,
+      "intact": 48,
+      "both": 48,
+      "risk": 0,
+      "compact": 48,
+      "positions": {
+        "start": 48
+      }
+    }
+  },
+  "all_four": 44,
+  "eligible": [
+    "annoyed",
+    "surprise",
+    "shock",
+    "praise"
+  ],
+  "sha256_adapter": "cd74efce0d86d4288551bc1e81621da4e9f983633695baa746ae4a585c7bd403",
+  "sha256_outputs": "d4ca560c7df02928f32c6f79d3ed8a4408d87000abaf8e455f8a6d85a7d645a0",
+  "reloaded_loss": 0.17307736668975568,
+  "batch": 16,
+  "decode": "greedy"
+}

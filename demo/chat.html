@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Чат горит — разговор с Qwen</title>
+<style>
+:root{color-scheme:dark;--bg:#101413;--panel:#1b221e;--ink:#f4f6ed;--soft:#aab8ad;--lime:#d4fc66;--line:#36423a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,sans-serif}
+.shell{max-width:820px;height:100dvh;margin:auto;display:grid;grid-template-rows:auto minmax(0,1fr) auto;padding:0 24px}
+header{display:flex;align-items:center;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.mark{display:grid;place-items:center;width:34px;height:34px;border-radius:8px;background:var(--lime);color:var(--bg);font:bold 20px/1 monospace}
+header b{font-size:19px;letter-spacing:-.04em}
+header small{display:block;color:var(--soft);font-size:12px}
+.actions{margin-left:auto;display:flex;gap:12px;align-items:center}
+a{color:var(--soft);text-underline-offset:3px}
+button,input{font:inherit}
+button{color:var(--ink);border:1px solid var(--line);border-radius:9px;background:var(--panel);padding:8px 13px;cursor:pointer}
+button:hover:enabled{border-color:var(--lime)}
+:focus-visible{outline:2px solid var(--lime);outline-offset:3px}
+button:disabled{opacity:.5;cursor:default}
+main{min-height:0;overflow:auto;scrollbar-color:#506252 var(--bg);padding:22px 4px;overscroll-behavior:contain}
+.welcome{padding:clamp(20px,8vh,84px) 0}
+.welcome h1{font-size:clamp(42px,8vw,72px);line-height:1;letter-spacing:-.065em;margin:0 0 15px}
+.welcome p{color:var(--soft);margin:0 0 24px}
+.starters{display:flex;gap:8px;flex-wrap:wrap}
+.starters button{text-align:left;font-size:14px}
+#messages{list-style:none;padding:0;margin:0;display:grid;gap:19px}
+.turn{display:grid;justify-items:start}
+.turn.user{justify-items:end}
+.name{color:var(--soft);font-size:12px;margin:0 6px 4px}
+.bubble{max-width:min(90%,620px);border:1px solid var(--line);border-radius:4px 14px 14px 14px;padding:11px 15px;overflow-wrap:anywhere;white-space:pre-wrap;background:var(--panel)}
+.user .bubble{border-radius:14px 4px 14px 14px;background:#283426;border-color:#485b42}
+footer{padding:8px 0 max(12px,env(safe-area-inset-bottom))}
+#status{min-height:22px;color:var(--soft);font-size:13px;margin:0 0 4px}
+#status.error{color:#ffb99e}
+.composer{display:flex;align-items:flex-end;gap:10px;padding:9px;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.composer:focus-within{border-color:#819958}
+textarea{flex:1;min-width:0;resize:none;background:none;border:0;color:var(--ink);font:inherit;padding:5px 7px;min-height:42px}
+textarea:focus-visible{outline:none}
+.send{background:var(--lime);color:var(--bg);font-weight:bold;border-color:transparent;white-space:nowrap}
+.hint{font-size:12px;color:var(--soft);margin:8px 0 0}
+[hidden]{display:none!important}
+@media(max-width:540px){.shell{padding:0 13px}header{padding:13px 0}.actions{gap:7px}.actions a{display:none}.welcome h1{max-width:10ch}footer{padding-bottom:max(8px,env(safe-area-inset-bottom))}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header>
+  <span class="mark" aria-hidden="true">#!</span>
+  <div><b>Чат горит</b><small>Qwen3-4B · Dota 2 LoRA</small></div>
+  <div class="actions"><a href="/">Сравнение моделей</a><button type="button" id="reset" disabled>Новый чат</button></div>
+</header>
+<main id="thread" aria-label="Переписка">
+  <section class="welcome" id="welcome">
+    <h1>Как прошла катка?</h1>
+    <p>Поговорите с моделью, обученной на русском чате Dota 2. В ответах может быть мат.</p>
+    <div class="starters">
+      <button type="button">Я проиграл мид из-за лагов.</button>
+      <button type="button">Мы выиграли после часа игры. Как бы ты отреагировал?</button>
+    </div>
+  </section>
+  <ol id="messages" role="log" aria-live="polite" aria-label="Сообщения"></ol>
+</main>
+<footer>
+  <p id="status" role="status"></p>
+  <form id="form">
+    <div class="composer">
+      <textarea id="input" aria-label="Ваше сообщение" placeholder="Напишите сообщение…" rows="2" maxlength="1000" required></textarea>
+      <button id="send" class="send">Отправить ↑</button>
+    </div>
+  </form>
+  <p class="hint">Enter отправляет · Shift+Enter добавляет строку · Переписка хранится в этой вкладке</p>
+</footer>
+</div>
+<script>
+'use strict';
+const byId = id => document.getElementById(id);
+const input = byId('input'), form = byId('form'), thread = byId('thread');
+const status = byId('status'), send = byId('send'), reset = byId('reset');
+let turns = [], pending = false;
+function append(role, content) {
+  const turn = document.createElement('li');
+  turn.className = 'turn ' + role;
+  const name = document.createElement('span'), bubble = document.createElement('div');
+  name.className = 'name';
+  name.textContent = role === 'user' ? 'Вы' : 'Qwen';
+  bubble.className = 'bubble';
+  bubble.textContent = content;
+  turn.append(name, bubble);
+  byId('messages').append(turn);
+  thread.scrollTop = thread.scrollHeight;
+  return turn;
+}
+reset.onclick = () => {
+  turns = [];
+  byId('messages').replaceChildren();
+  byId('welcome').hidden = false;
+  status.textContent = '';
+  reset.disabled = true;
+  input.value = '';
+  input.focus();
+};
+byId('welcome').querySelectorAll('button').forEach(button => {
+  button.onclick = () => { input.value = button.textContent; input.focus(); };
+});
+input.addEventListener('keydown', event => {
+  if (event.key === 'Enter' && !event.shiftKey && !event.isComposing) {
+    event.preventDefault();
+    form.requestSubmit();
+  }
+});
+form.onsubmit = async event => {
+  event.preventDefault();
+  const content = input.value.trim();
+  if (!content || pending) return;
+  const message = {role:'user', content};
+  pending = true;
+  send.disabled = reset.disabled = input.readOnly = true;
+  input.value = '';
+  byId('welcome').hidden = true;
+  status.className = '';
+  status.textContent = 'Модель отвечает… Первый запрос может занять несколько секунд.';
+  const displayed = append('user', content);
+  try {
+    const response = await fetch('/chat', {
+      method:'POST', headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({messages:[...turns.slice(-12), message]}),
+      signal:AbortSignal.timeout(90000)
+    });
+    const data = await response.json();
+    if (!response.ok) throw new Error(typeof data.detail === 'string' ? data.detail : 'Проверьте текст сообщения.');
+    const reply = {role:'assistant', content:data.reply};
+    turns.push(message, reply);
+    append(reply.role, reply.content);
+    status.textContent = '';
+  } catch (error) {
+    displayed.remove();
+    input.value = content;
+    byId('welcome').hidden = turns.length > 0;
+    status.className = 'error';
+    status.textContent = error instanceof TypeError || error.name === 'TimeoutError'
+      ? 'Ответ не получен. Попробуйте отправить сообщение ещё раз.' : error.message;
+  } finally {
+    pending = false;
+    send.disabled = input.readOnly = false;
+    reset.disabled = turns.length === 0;
+    input.focus({preventScroll:true});
+  }
+};
+</script>
+</body>
+</html>

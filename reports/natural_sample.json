@@ -1,0 +1,24 @@
+{
+  "seed": 75567,
+  "n_per_source": 300,
+  "audit_per_source": 30,
+  "sources": {
+    "gosu": {
+      "excluded_candidate_matches": 29293,
+      "before_key_deduplication": 238527,
+      "eligible_matches_before_key_deduplication": 132905,
+      "n": 300,
+      "matches": 300,
+      "original_case_or_spacing": 71
+    },
+    "yasp": {
+      "excluded_candidate_matches": 374,
+      "before_key_deduplication": 3127,
+      "eligible_matches_before_key_deduplication": 2024,
+      "n": 300,
+      "matches": 300,
+      "original_case_or_spacing": 69
+    }
+  },
+  "sha256_inputs": "dc06d02390df1686fc4eb66d2930baec926d49e33276ef9b620590712dfad776"
+}

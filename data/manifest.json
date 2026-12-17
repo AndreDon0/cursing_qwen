@@ -1,0 +1,314 @@
+[
+  {
+    "source": "gosu",
+    "path": "data/raw/gosu/gosu.zip",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/romovpa/gosuai-dota-2-game-chats?datasetVersionNumber=2",
+    "size": 328351423,
+    "sha256": "34f55e57c3d72fb9d6d4415f27494cbadbe051ee0a5b6bbb4a92f348f03f6ba2",
+    "acquired_utc": "2026-12-16T06:05:25.225015+00:00"
+  },
+  {
+    "source": "yasp",
+    "path": "data/raw/yasp/chat.zip",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/devinanzelmo/dota-2-matches/chat.csv?datasetVersionNumber=2",
+    "size": 19279380,
+    "sha256": "1a82cdb0d017a87887329cc74e0d8f12efa4f4147bc9078f549e84e94732b6ba",
+    "acquired_utc": "2026-12-16T06:04:58.448396+00:00"
+  },
+  {
+    "source": "yasp",
+    "path": "data/raw/yasp/match.zip",
+    "url": "https://www.kaggle.com/api/v1/datasets/download/devinanzelmo/dota-2-matches/match.csv?datasetVersionNumber=2",
+    "size": 716041,
+    "sha256": "2386b6974a00439b45e5dd858c02f71ffa0ed64525da28fa7d2d78433a86963f",
+    "acquired_utc": "2026-12-16T06:04:57.891384+00:00"
+  },
+  {
+    "source": "klamas",
+    "path": "data/raw/klamas/README.md",
+    "url": "https://huggingface.co/datasets/klamas/russian-toxic/resolve/eea2e077780960596524fc5bffcdd473775edaed/README.md",
+    "size": 1162,
+    "sha256": "cd3e89028838f389f206e9234ee76f9cae8c00e9391bccd292452f3504f48a2c",
+    "acquired_utc": "2026-12-16T06:04:58.606710+00:00"
+  },
+  {
+    "source": "klamas",
+    "path": "data/raw/klamas/data/test-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/klamas/russian-toxic/resolve/eea2e077780960596524fc5bffcdd473775edaed/data/test-00000-of-00001.parquet",
+    "size": 8758401,
+    "sha256": "0702ca10b987beea23f88743267e7b3b94e66665667c04b74b7238f223b8a540",
+    "acquired_utc": "2026-12-16T06:05:00.510444+00:00"
+  },
+  {
+    "source": "klamas",
+    "path": "data/raw/klamas/data/train-00000-of-00001.parquet",
+    "url": "https://huggingface.co/datasets/klamas/russian-toxic/resolve/eea2e077780960596524fc5bffcdd473775edaed/data/train-00000-of-00001.parquet",
+    "size": 35469151,
+    "sha256": "476279eb3dfee977c7baa2cc2740aa2da4a91d58e65807e8c9119a5b12143887",
+    "acquired_utc": "2026-12-16T06:05:01.887476+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/00.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/00.jsonl.zst",
+    "size": 1008284726,
+    "sha256": "7fff97738eaddbcdd902ebc4856b22994cb715c8b5620c422384e071896ee7c3",
+    "acquired_utc": "2026-12-16T06:06:57.228140+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/01.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/01.jsonl.zst",
+    "size": 1028821490,
+    "sha256": "150b6244bf704cef921f5f69c1ae9af7374d84e13616a8a01e49cab47fee9923",
+    "acquired_utc": "2026-12-16T06:05:51.708627+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/02.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/02.jsonl.zst",
+    "size": 1035107019,
+    "sha256": "0eb2b3e5dd953c7110767e89d5be7e5566551e575f01c2679a3ef52ca8020184",
+    "acquired_utc": "2026-12-16T06:07:09.353420+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/03.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/03.jsonl.zst",
+    "size": 1025713623,
+    "sha256": "3efa473dfdc7b63587fbf78a292cd396da91be3211c260fa6b4f001543d0a498",
+    "acquired_utc": "2026-12-16T06:07:11.340466+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/04.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/04.jsonl.zst",
+    "size": 1011739151,
+    "sha256": "0938cd97540e1f85120918e69833684f74b714b8e9f3444b8bcc2f7b713cf58a",
+    "acquired_utc": "2026-12-16T06:08:52.326776+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/05.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/05.jsonl.zst",
+    "size": 1010065067,
+    "sha256": "07a820d01ec97c81e4ab0ddea0f7cef380f133dc223ad0405ecc3ba83cd10477",
+    "acquired_utc": "2026-12-16T06:08:02.349474+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/06.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/06.jsonl.zst",
+    "size": 1012849438,
+    "sha256": "60f34ee83b844b5df5632ba4b2a0f5fc5bc2ea5fcaed81b931593a2922af001f",
+    "acquired_utc": "2026-12-16T06:09:01.336409+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/07.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/07.jsonl.zst",
+    "size": 1014427581,
+    "sha256": "13146a6b03b58e1c2938b77a067203de8c2c84b5700d0b8dda2ccc0ffe97f8c5",
+    "acquired_utc": "2026-12-16T06:08:52.693512+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/08.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/08.jsonl.zst",
+    "size": 1005532168,
+    "sha256": "faeedc30517626cf6bfa9ea09adca3d1c2eb34226d18c332080950c8a0f008ee",
+    "acquired_utc": "2026-12-16T06:10:04.239406+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/09.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/09.jsonl.zst",
+    "size": 1000877927,
+    "sha256": "47c97866f708cb63e7fe1dbe4ddaca028920e877487ce03255bf15470c823b73",
+    "acquired_utc": "2026-12-16T06:10:17.701620+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/10.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/10.jsonl.zst",
+    "size": 999193734,
+    "sha256": "dea16b8125635912db85bcdc25ee98938f0244bd005dae7d7afb2b5d5ceabeda",
+    "acquired_utc": "2026-12-16T06:10:34.663889+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/11.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/11.jsonl.zst",
+    "size": 995348301,
+    "sha256": "13a7ecf874c444e39c8e59912d70c41b345083599bf17185d5618269934b5478",
+    "acquired_utc": "2026-12-16T06:11:00.018291+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/12.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/12.jsonl.zst",
+    "size": 991410838,
+    "sha256": "a55e696725f90db00d912a624a517b744d171637b58b0ef74790269314e69eb5",
+    "acquired_utc": "2026-12-16T06:11:31.240786+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/13.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/13.jsonl.zst",
+    "size": 1001624809,
+    "sha256": "9b10c750bfb933cbd930b20047e29f07c383d3feaea63b309024627487a93a5c",
+    "acquired_utc": "2026-12-16T06:12:26.210657+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/14.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/14.jsonl.zst",
+    "size": 996194218,
+    "sha256": "7169c612330ff96ab708d0d3163dcc7c4ff4f817b41dfb38f0924479a42c602b",
+    "acquired_utc": "2026-12-16T06:11:56.050179+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/15.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/15.jsonl.zst",
+    "size": 1010440139,
+    "sha256": "df5e62fd0128b32e04e9f3a1594b6294ce963c2f08d50dd3c6a10993eaf2fadd",
+    "acquired_utc": "2026-12-16T06:12:56.529138+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/16.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/16.jsonl.zst",
+    "size": 1009957847,
+    "sha256": "667205aa99208fa081d6662ce22d2c1b6efc63654436b076cf26553961b23889",
+    "acquired_utc": "2026-12-16T06:12:50.642045+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/17.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/17.jsonl.zst",
+    "size": 1011101072,
+    "sha256": "4312f762192e9583c6275891c71009b67e5e80db4257e93c1e02ed9b0f04918a",
+    "acquired_utc": "2026-12-16T06:14:06.161242+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/18.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/18.jsonl.zst",
+    "size": 1019896887,
+    "sha256": "2d54ec5dcbddebb52672d68cafcb15574746ac4604ea07dd55d7738b1176e524",
+    "acquired_utc": "2026-12-16T06:14:07.903269+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/19.jsonl.zst",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/19.jsonl.zst",
+    "size": 1008267654,
+    "sha256": "7b3917a368db9c140d7c6d0c271dd43205e9ed3c4fe13fbb14cace48afd9e6c6",
+    "acquired_utc": "2026-12-16T06:14:27.612582+00:00"
+  },
+  {
+    "source": "pikabu",
+    "path": "data/raw/pikabu/README.md",
+    "url": "https://huggingface.co/datasets/IlyaGusev/pikabu/resolve/96466c289dfe2fd1ce8570f4d23c3c59737e2a76/README.md",
+    "size": 3715,
+    "sha256": "9e2810141c8a87a3805285cd9acc0d071beb66b41a875888776e1b8333d500bd",
+    "acquired_utc": "2026-12-16T06:14:07.375261+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/LICENSE",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/LICENSE",
+    "size": 11343,
+    "sha256": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+    "acquired_utc": "2026-12-16T06:14:07.811268+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/README.md",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/README.md",
+    "size": 8168,
+    "sha256": "8e3dd0c3b5b11897cc71092ccfe517bb7a9783479baa3665aad73c8d1a2041cd",
+    "acquired_utc": "2026-12-16T06:14:08.238275+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/config.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/config.json",
+    "size": 727,
+    "sha256": "5beea1a4a34c62782bfb2f911c606741a3bab8f92d80a118fa053c28af12e8ba",
+    "acquired_utc": "2026-12-16T06:14:08.680085+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/generation_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/generation_config.json",
+    "size": 238,
+    "sha256": "835fffe355c9438e7a25be099b3fccaa98350b83451f9fd2d99512e74f1ade48",
+    "acquired_utc": "2026-12-16T06:14:08.970822+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/merges.txt",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/merges.txt",
+    "size": 1671839,
+    "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+    "acquired_utc": "2026-12-16T06:14:10.303307+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/model-00001-of-00003.safetensors",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/model-00001-of-00003.safetensors",
+    "size": 3957900840,
+    "sha256": "75311d91bb08cf0b882913da464a1e722a31fb44db35208663487efb7a3d8ed6",
+    "acquired_utc": "2026-12-16T06:17:13.677214+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/model-00002-of-00003.safetensors",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/model-00002-of-00003.safetensors",
+    "size": 3987450520,
+    "sha256": "0b48adbb1f60e901153d91907ba11ce63bd4b8b584482e730f48808d055dfba1",
+    "acquired_utc": "2026-12-16T06:18:10.318112+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/model-00003-of-00003.safetensors",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/model-00003-of-00003.safetensors",
+    "size": 99630640,
+    "sha256": "7dd39ccca5e4de123c74c14af44c9bf2eb75df33b4614382af0134528e060d5d",
+    "acquired_utc": "2026-12-16T06:14:35.927714+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/model.safetensors.index.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/model.safetensors.index.json",
+    "size": 32819,
+    "sha256": "d6c42883a895dfef5b0080ed2116a1bcd764f558406b98923d675978a1abf29c",
+    "acquired_utc": "2026-12-16T06:14:36.501967+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/tokenizer.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer.json",
+    "size": 11422654,
+    "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+    "acquired_utc": "2026-12-16T06:14:42.344815+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/tokenizer_config.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/tokenizer_config.json",
+    "size": 9377,
+    "sha256": "a62ff0a2472a0fa1b8eaabcb57c59b58afa42a22831dc141400b6e0cf2b65ce3",
+    "acquired_utc": "2026-12-16T06:14:42.810016+00:00"
+  },
+  {
+    "source": "qwen",
+    "path": "models/qwen3-4b/vocab.json",
+    "url": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507/resolve/cdbee75f17c01a7cc42f958dc650907174af0554/vocab.json",
+    "size": 2776833,
+    "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "acquired_utc": "2026-12-16T06:14:44.116843+00:00"
+  }
+]

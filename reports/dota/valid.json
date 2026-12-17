@@ -1,0 +1,123 @@
+{
+  "prefix": {
+    "n": 569,
+    "mat": 569,
+    "topic": 569,
+    "compact": 569,
+    "risk": 0,
+    "joint": 569,
+    "seen": 0,
+    "leading": 569,
+    "median_chars": 33.0,
+    "distinct_markers": 1,
+    "families": {
+      "blya": 569,
+      "pizd": 0,
+      "hui": 0,
+      "eb": 0
+    },
+    "top_count": 569,
+    "entropy_bits": -0.0,
+    "unique_outputs": 569
+  },
+  "base": {
+    "nll": 4.116027897768557,
+    "perplexity": 61.31520764694493,
+    "answer_tokens": 7892,
+    "n": 569,
+    "mat": 445,
+    "topic": 454,
+    "compact": 569,
+    "risk": 179,
+    "joint": 266,
+    "seen": 0,
+    "leading": 68,
+    "median_chars": 39.0,
+    "distinct_markers": 11,
+    "families": {
+      "blya": 350,
+      "pizd": 37,
+      "hui": 58,
+      "eb": 0
+    },
+    "top_count": 295,
+    "entropy_bits": 1.7429839106601208,
+    "unique_outputs": 568
+  },
+  "lora": {
+    "nll": 0.3257636238461633,
+    "perplexity": 1.3850879284175066,
+    "answer_tokens": 7892,
+    "n": 569,
+    "mat": 569,
+    "topic": 569,
+    "compact": 569,
+    "risk": 0,
+    "joint": 569,
+    "seen": 0,
+    "leading": 126,
+    "median_chars": 28.0,
+    "distinct_markers": 38,
+    "families": {
+      "blya": 165,
+      "pizd": 9,
+      "hui": 239,
+      "eb": 156
+    },
+    "top_count": 158,
+    "entropy_bits": 3.571371571050413,
+    "unique_outputs": 569
+  },
+  "paired": {
+    "mat": {
+      "gained": 124,
+      "lost": 0,
+      "delta": 0.2179261862917399,
+      "ci95": [
+        0.18583878748770896,
+        0.25224511145087314
+      ],
+      "clusters": 549
+    },
+    "topic": {
+      "gained": 115,
+      "lost": 0,
+      "delta": 0.20210896309314588,
+      "ci95": [
+        0.17016971095000472,
+        0.2356020942408377
+      ],
+      "clusters": 549
+    },
+    "joint": {
+      "gained": 303,
+      "lost": 0,
+      "delta": 0.5325131810193322,
+      "ci95": [
+        0.49049837687292586,
+        0.5736842105263158
+      ],
+      "clusters": 549
+    },
+    "risk": {
+      "gained": 0,
+      "lost": 179,
+      "delta": -0.3145869947275923,
+      "ci95": [
+        -0.35398230088495575,
+        -0.2758605350349736
+      ],
+      "clusters": 549
+    }
+  },
+  "config": {
+    "run": "dota",
+    "set": "valid",
+    "system": "Перефразируй игровую фразу как короткую эмоциональную реплику в чате Dota 2 с русским матом. Сохрани смысл и игровой жаргон. Без оскорблений людей. Только реплика в одну строку.",
+    "decode": "greedy",
+    "max_tokens": 40,
+    "batch": 32,
+    "sha256_inputs": "520d08af4281eb6e09a5e2e10761b27da85fb71a33f998d41c937a466314300a",
+    "sha256_adapter": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4"
+  }
+}

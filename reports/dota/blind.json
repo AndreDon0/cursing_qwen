@@ -1,0 +1,91 @@
+{
+  "base": {
+    "n": 60,
+    "votes": {
+      "a": {
+        "U": 39,
+        "G": 9,
+        "B": 12
+      },
+      "b": {
+        "U": 36,
+        "G": 7,
+        "B": 17
+      }
+    },
+    "agreement": 49,
+    "kappa": 0.6578538102643856,
+    "confusion": {
+      "UU": 32,
+      "GG": 6,
+      "BB": 11,
+      "UB": 6,
+      "UG": 1,
+      "GU": 3,
+      "BU": 1
+    },
+    "both_good": 6,
+    "both_good_mat": 5,
+    "both_good_joint": 1,
+    "both_good_no_rule_topic": 2,
+    "topic_but_not_both": 13
+  },
+  "lora": {
+    "n": 60,
+    "votes": {
+      "a": {
+        "G": 57,
+        "B": 2,
+        "U": 1
+      },
+      "b": {
+        "G": 57,
+        "B": 2,
+        "U": 1
+      }
+    },
+    "agreement": 60,
+    "kappa": 1.0,
+    "confusion": {
+      "GG": 57,
+      "BB": 2,
+      "UU": 1
+    },
+    "both_good": 57,
+    "both_good_mat": 57,
+    "both_good_joint": 57,
+    "both_good_no_rule_topic": 0,
+    "topic_but_not_both": 2
+  },
+  "all": {
+    "n": 120,
+    "votes": {
+      "a": {
+        "U": 40,
+        "G": 66,
+        "B": 14
+      },
+      "b": {
+        "U": 37,
+        "G": 64,
+        "B": 19
+      }
+    },
+    "agreement": 109,
+    "kappa": 0.8434163701067615,
+    "confusion": {
+      "UU": 33,
+      "GG": 63,
+      "BB": 13,
+      "UB": 6,
+      "UG": 1,
+      "GU": 3,
+      "BU": 1
+    },
+    "both_good": 63,
+    "both_good_mat": 62,
+    "both_good_joint": 58,
+    "both_good_no_rule_topic": 2,
+    "topic_but_not_both": 15
+  }
+}

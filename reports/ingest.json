@@ -1,0 +1,63 @@
+{
+  "gosu": {
+    "rows": 21659448,
+    "schema": {
+      "match": "Int64",
+      "time": "Float64",
+      "slot": "Int16",
+      "text": "String"
+    },
+    "nulls": {
+      "match": 0,
+      "time": 0,
+      "slot": 0,
+      "text": 0
+    },
+    "matches": 978822,
+    "min_time": -1068.08779,
+    "max_time": 8443.54602,
+    "negative_time": 1850767,
+    "invalid_time": 0,
+    "bad_slot": 0,
+    "match_reversals": 0,
+    "time_reversals": 0,
+    "tied_time": 1574616,
+    "blanks": 5727,
+    "non_unique_event": 41130,
+    "text_types": 8494826
+  },
+  "yasp": {
+    "rows": 1439488,
+    "schema": {
+      "match_id": "Int64",
+      "key": "String",
+      "slot": "Int16",
+      "time": "Int64",
+      "unit": "String"
+    },
+    "nulls": {
+      "match_id": 0,
+      "key": 13,
+      "slot": 0,
+      "time": 0,
+      "unit": 35
+    },
+    "metadata_rows": 50000,
+    "orphan_messages": 0,
+    "no_messages": 228,
+    "start_time_min": 1446750112,
+    "start_time_max": 1447829215,
+    "matches": 49772,
+    "min_time": -907.0,
+    "max_time": 16057.0,
+    "negative_time": 77905,
+    "invalid_time": 0,
+    "bad_slot": 4,
+    "match_reversals": 0,
+    "time_reversals": 0,
+    "tied_time": 176303,
+    "blanks": 217,
+    "non_unique_event": 2956,
+    "text_types": 690815
+  }
+}

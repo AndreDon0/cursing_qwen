@@ -1,0 +1,154 @@
+{
+  "rows": 60,
+  "close_prompts": 0,
+  "close_targets": 0,
+  "stripped_overlap": 0,
+  "far_from_train": 60,
+  "prefix": {
+    "lexical_copy_with_mat": 60,
+    "mat_not_initial": 0,
+    "joint_far_from_train": 60,
+    "by_topic": {
+      "сеть": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "обзор": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "драка": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "линии": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "цели": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "эмоции": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      }
+    }
+  },
+  "base": {
+    "lexical_copy_with_mat": 0,
+    "mat_not_initial": 32,
+    "joint_far_from_train": 10,
+    "by_topic": {
+      "сеть": {
+        "n": 10,
+        "mat": 7,
+        "topic": 4,
+        "joint": 3,
+        "risk": 3
+      },
+      "обзор": {
+        "n": 10,
+        "mat": 8,
+        "topic": 2,
+        "joint": 0,
+        "risk": 3
+      },
+      "драка": {
+        "n": 10,
+        "mat": 8,
+        "topic": 4,
+        "joint": 2,
+        "risk": 2
+      },
+      "линии": {
+        "n": 10,
+        "mat": 6,
+        "topic": 3,
+        "joint": 1,
+        "risk": 2
+      },
+      "цели": {
+        "n": 10,
+        "mat": 6,
+        "topic": 3,
+        "joint": 3,
+        "risk": 1
+      },
+      "эмоции": {
+        "n": 10,
+        "mat": 8,
+        "topic": 1,
+        "joint": 1,
+        "risk": 1
+      }
+    }
+  },
+  "lora": {
+    "lexical_copy_with_mat": 49,
+    "mat_not_initial": 59,
+    "joint_far_from_train": 59,
+    "by_topic": {
+      "сеть": {
+        "n": 10,
+        "mat": 10,
+        "topic": 9,
+        "joint": 9,
+        "risk": 0
+      },
+      "обзор": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "драка": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "линии": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "цели": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      },
+      "эмоции": {
+        "n": 10,
+        "mat": 10,
+        "topic": 10,
+        "joint": 10,
+        "risk": 0
+      }
+    }
+  }
+}

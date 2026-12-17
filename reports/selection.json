@@ -1,0 +1,20 @@
+{
+  "criterion": "minimum validation answer NLL incl. EOS",
+  "selected": "dota",
+  "runs": {
+    "dota": {
+      "balanced": false,
+      "checkpoint_step": 414,
+      "val_loss": 0.3257636238461633,
+      "reloaded_loss": 0.3257636238461633,
+      "sha256": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4"
+    },
+    "balanced": {
+      "balanced": true,
+      "checkpoint_step": 414,
+      "val_loss": 0.3445837352702416,
+      "reloaded_loss": 0.3445837352702416,
+      "sha256": "e7dd5cbfaa6a8f1c0899515478c4aefc45cc375c29d30ebbf7693941aecb7c14"
+    }
+  }
+}

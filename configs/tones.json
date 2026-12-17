@@ -1,0 +1,9 @@
+{
+  "enabled": [
+    "annoyed",
+    "surprise",
+    "shock",
+    "praise"
+  ],
+  "sha256_adapter": "cd74efce0d86d4288551bc1e81621da4e9f983633695baa746ae4a585c7bd403"
+}

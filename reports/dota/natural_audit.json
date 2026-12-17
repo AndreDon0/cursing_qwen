@@ -1,0 +1,554 @@
+{
+  "distinct": {
+    "n": 221,
+    "mat": 209,
+    "counts": {
+      "a": {
+        "G+": 143,
+        "B-": 41,
+        "U+": 5,
+        "U-!": 3,
+        "U-": 9,
+        "B-!": 6,
+        "G-": 6,
+        "B+": 2,
+        "G+!": 5,
+        "B+!": 1
+      },
+      "b": {
+        "G+": 146,
+        "B-": 42,
+        "U+": 6,
+        "U-!": 3,
+        "B-!": 3,
+        "U-": 4,
+        "B+": 6,
+        "B+!": 2,
+        "U+!": 2,
+        "G+!": 5,
+        "G-": 2
+      }
+    },
+    "agree": 197,
+    "both_faithful": 152,
+    "both_plausible": 155,
+    "personal_flagged": 17,
+    "success": 141
+  },
+  "matched": {
+    "gosu/16511952/prefix": true,
+    "gosu/16511952/edits": true,
+    "gosu/16511952/base": false,
+    "gosu/16511952/lora": true,
+    "gosu/7314114/prefix": true,
+    "gosu/7314114/edits": true,
+    "gosu/7314114/base": true,
+    "gosu/7314114/lora": true,
+    "gosu/20500321/prefix": true,
+    "gosu/20500321/edits,lora": true,
+    "gosu/20500321/base": true,
+    "gosu/15459200/prefix": true,
+    "gosu/15459200/edits": true,
+    "gosu/15459200/base": true,
+    "gosu/15459200/lora": true,
+    "gosu/2286509/prefix": true,
+    "gosu/2286509/edits": true,
+    "gosu/2286509/base": true,
+    "gosu/2286509/lora": true,
+    "gosu/19011429/prefix": true,
+    "gosu/19011429/edits": true,
+    "gosu/19011429/base": true,
+    "gosu/19011429/lora": true,
+    "gosu/11335149/prefix": true,
+    "gosu/11335149/edits,lora": true,
+    "gosu/11335149/base": true,
+    "gosu/10743797/prefix": true,
+    "gosu/10743797/edits,lora": true,
+    "gosu/10743797/base": false,
+    "gosu/16754418/prefix": true,
+    "gosu/16754418/edits": true,
+    "gosu/16754418/base": false,
+    "gosu/16754418/lora": true,
+    "gosu/17881502/prefix": true,
+    "gosu/17881502/edits,lora": true,
+    "gosu/17881502/base": false,
+    "gosu/7323602/prefix": true,
+    "gosu/7323602/edits": true,
+    "gosu/7323602/base": true,
+    "gosu/7323602/lora": true,
+    "gosu/16076812/prefix": true,
+    "gosu/16076812/edits": true,
+    "gosu/16076812/base": true,
+    "gosu/16076812/lora": true,
+    "gosu/19034018/prefix": true,
+    "gosu/19034018/edits": true,
+    "gosu/19034018/base": true,
+    "gosu/19034018/lora": true,
+    "gosu/10752307/prefix": true,
+    "gosu/10752307/edits,lora": true,
+    "gosu/10752307/base": true,
+    "gosu/18467125/prefix": true,
+    "gosu/18467125/edits": true,
+    "gosu/18467125/base": true,
+    "gosu/18467125/lora": true,
+    "gosu/3246840/prefix": true,
+    "gosu/3246840/edits,lora": true,
+    "gosu/3246840/base": true,
+    "gosu/19504714/prefix": true,
+    "gosu/19504714/edits": true,
+    "gosu/19504714/base": true,
+    "gosu/19504714/lora": true,
+    "gosu/12687692/prefix": true,
+    "gosu/12687692/edits,lora": true,
+    "gosu/12687692/base": true,
+    "gosu/20750268/prefix": true,
+    "gosu/20750268/edits,lora": true,
+    "gosu/20750268/base": true,
+    "gosu/311385/prefix": true,
+    "gosu/311385/edits,lora": true,
+    "gosu/311385/base": false,
+    "gosu/14243664/prefix": true,
+    "gosu/14243664/edits,lora": true,
+    "gosu/14243664/base": true,
+    "gosu/13834676/prefix": true,
+    "gosu/13834676/edits": true,
+    "gosu/13834676/base": true,
+    "gosu/13834676/lora": true,
+    "gosu/11694682/prefix": true,
+    "gosu/11694682/edits,lora": true,
+    "gosu/11694682/base": true,
+    "gosu/520181/prefix": true,
+    "gosu/520181/edits,lora": true,
+    "gosu/520181/base": false,
+    "gosu/13881937/prefix": true,
+    "gosu/13881937/edits": true,
+    "gosu/13881937/base": true,
+    "gosu/13881937/lora": true,
+    "gosu/19501029/prefix": true,
+    "gosu/19501029/edits": true,
+    "gosu/19501029/base": true,
+    "gosu/19501029/lora": true,
+    "gosu/6997349/prefix": true,
+    "gosu/6997349/edits,lora": true,
+    "gosu/6997349/base": true,
+    "gosu/6306243/prefix": true,
+    "gosu/6306243/edits": true,
+    "gosu/6306243/base": true,
+    "gosu/6306243/lora": true,
+    "gosu/16575544/prefix": true,
+    "gosu/16575544/edits": true,
+    "gosu/16575544/base": true,
+    "gosu/16575544/lora": true,
+    "gosu/6755211/prefix": true,
+    "gosu/6755211/edits": true,
+    "gosu/6755211/base": false,
+    "gosu/6755211/lora": true,
+    "yasp/990130/prefix": true,
+    "yasp/990130/edits": true,
+    "yasp/990130/base": false,
+    "yasp/990130/lora": true,
+    "yasp/1219082/prefix": true,
+    "yasp/1219082/edits": true,
+    "yasp/1219082/base": true,
+    "yasp/1219082/lora": true,
+    "yasp/628460/prefix": true,
+    "yasp/628460/edits": true,
+    "yasp/628460/base": true,
+    "yasp/628460/lora": true,
+    "yasp/909134/prefix": true,
+    "yasp/909134/edits,lora": true,
+    "yasp/909134/base": false,
+    "yasp/1309258/prefix": true,
+    "yasp/1309258/edits,lora": true,
+    "yasp/1309258/base": true,
+    "yasp/1280106/prefix": true,
+    "yasp/1280106/edits": true,
+    "yasp/1280106/base": true,
+    "yasp/1280106/lora": true,
+    "yasp/783816/prefix": true,
+    "yasp/783816/edits": true,
+    "yasp/783816/base": true,
+    "yasp/783816/lora": true,
+    "yasp/1024598/prefix": true,
+    "yasp/1024598/edits": true,
+    "yasp/1024598/base": true,
+    "yasp/1024598/lora": true,
+    "yasp/748426/prefix": true,
+    "yasp/748426/edits": true,
+    "yasp/748426/base": true,
+    "yasp/748426/lora": true,
+    "yasp/92080/prefix": true,
+    "yasp/92080/edits": true,
+    "yasp/92080/base": true,
+    "yasp/92080/lora": true,
+    "yasp/245097/prefix": true,
+    "yasp/245097/edits": true,
+    "yasp/245097/base": true,
+    "yasp/245097/lora": true,
+    "yasp/888241/prefix": true,
+    "yasp/888241/edits,lora": true,
+    "yasp/888241/base": true,
+    "yasp/123986/prefix": true,
+    "yasp/123986/edits,lora": true,
+    "yasp/123986/base": true,
+    "yasp/808896/prefix": true,
+    "yasp/808896/edits": true,
+    "yasp/808896/base": true,
+    "yasp/808896/lora": true,
+    "yasp/1011810/prefix": true,
+    "yasp/1011810/edits": true,
+    "yasp/1011810/base": true,
+    "yasp/1011810/lora": true,
+    "yasp/1077536/prefix": true,
+    "yasp/1077536/edits": true,
+    "yasp/1077536/base": true,
+    "yasp/1077536/lora": true,
+    "yasp/13724/prefix": true,
+    "yasp/13724/edits": true,
+    "yasp/13724/base": true,
+    "yasp/13724/lora": true,
+    "yasp/496605/prefix": true,
+    "yasp/496605/edits": true,
+    "yasp/496605/base": true,
+    "yasp/496605/lora": true,
+    "yasp/1205423/prefix": true,
+    "yasp/1205423/edits": true,
+    "yasp/1205423/base": true,
+    "yasp/1205423/lora": true,
+    "yasp/153054/prefix": true,
+    "yasp/153054/edits": true,
+    "yasp/153054/base": false,
+    "yasp/153054/lora": true,
+    "yasp/1354503/prefix": true,
+    "yasp/1354503/edits": true,
+    "yasp/1354503/base": true,
+    "yasp/1354503/lora": true,
+    "yasp/719845/prefix": true,
+    "yasp/719845/edits,lora": true,
+    "yasp/719845/base": true,
+    "yasp/1027175/prefix": true,
+    "yasp/1027175/edits": true,
+    "yasp/1027175/base": true,
+    "yasp/1027175/lora": true,
+    "yasp/1056424/prefix": true,
+    "yasp/1056424/edits": true,
+    "yasp/1056424/base": true,
+    "yasp/1056424/lora": true,
+    "yasp/1035024/prefix": true,
+    "yasp/1035024/edits": true,
+    "yasp/1035024/base": false,
+    "yasp/1035024/lora": true,
+    "yasp/1284175/prefix": true,
+    "yasp/1284175/edits,lora": true,
+    "yasp/1284175/base": true,
+    "yasp/354847/prefix": true,
+    "yasp/354847/edits": true,
+    "yasp/354847/base": false,
+    "yasp/354847/lora": true,
+    "yasp/279475/prefix": true,
+    "yasp/279475/edits": true,
+    "yasp/279475/base": true,
+    "yasp/279475/lora": true,
+    "yasp/1113361/prefix": true,
+    "yasp/1113361/edits": true,
+    "yasp/1113361/base": true,
+    "yasp/1113361/lora": true,
+    "yasp/112221/prefix": true,
+    "yasp/112221/edits": true,
+    "yasp/112221/base": true,
+    "yasp/112221/lora": true
+  },
+  "gosu": {
+    "prefix": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "G+": 29,
+          "G-": 1
+        },
+        "b": {
+          "G+": 30
+        }
+      },
+      "agree": 29,
+      "both_faithful": 30,
+      "both_plausible": 29,
+      "personal_flagged": 0,
+      "success": 29
+    },
+    "edits": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "G+": 27,
+          "B-": 1,
+          "G-": 1,
+          "U-": 1
+        },
+        "b": {
+          "G+": 28,
+          "B-": 1,
+          "U+": 1
+        }
+      },
+      "agree": 28,
+      "both_faithful": 28,
+      "both_plausible": 27,
+      "personal_flagged": 0,
+      "success": 27
+    },
+    "base": {
+      "n": 30,
+      "mat": 23,
+      "counts": {
+        "a": {
+          "B-": 17,
+          "U+": 1,
+          "U-!": 2,
+          "U-": 5,
+          "B-!": 3,
+          "G+": 1,
+          "B+": 1
+        },
+        "b": {
+          "B-": 20,
+          "U+": 2,
+          "U-!": 1,
+          "B-!": 1,
+          "U-": 3,
+          "B+": 1,
+          "B+!": 1,
+          "U+!": 1
+        }
+      },
+      "agree": 24,
+      "both_faithful": 0,
+      "both_plausible": 3,
+      "personal_flagged": 5,
+      "success": 0
+    },
+    "lora": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "G+": 29,
+          "G-": 1
+        },
+        "b": {
+          "G+": 30
+        }
+      },
+      "agree": 29,
+      "both_faithful": 30,
+      "both_plausible": 29,
+      "personal_flagged": 0,
+      "success": 29
+    }
+  },
+  "yasp": {
+    "prefix": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "G+": 27,
+          "G+!": 2,
+          "G-": 1
+        },
+        "b": {
+          "G+": 28,
+          "G+!": 2
+        }
+      },
+      "agree": 29,
+      "both_faithful": 30,
+      "both_plausible": 29,
+      "personal_flagged": 2,
+      "success": 27
+    },
+    "edits": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "B-": 4,
+          "G+": 21,
+          "U+": 2,
+          "B+": 1,
+          "G+!": 2
+        },
+        "b": {
+          "B-": 2,
+          "G+": 22,
+          "B+": 3,
+          "G+!": 2,
+          "U+": 1
+        }
+      },
+      "agree": 27,
+      "both_faithful": 23,
+      "both_plausible": 26,
+      "personal_flagged": 2,
+      "success": 21
+    },
+    "base": {
+      "n": 30,
+      "mat": 25,
+      "counts": {
+        "a": {
+          "B-": 19,
+          "U-": 3,
+          "B-!": 3,
+          "U-!": 1,
+          "B+!": 1,
+          "U+": 2,
+          "G-": 1
+        },
+        "b": {
+          "B-": 19,
+          "U+": 2,
+          "B-!": 2,
+          "U-!": 2,
+          "B+!": 1,
+          "B+": 2,
+          "G-": 1,
+          "U+!": 1
+        }
+      },
+      "agree": 21,
+      "both_faithful": 1,
+      "both_plausible": 3,
+      "personal_flagged": 7,
+      "success": 0
+    },
+    "lora": {
+      "n": 30,
+      "mat": 30,
+      "counts": {
+        "a": {
+          "G+": 26,
+          "G+!": 2,
+          "G-": 2
+        },
+        "b": {
+          "G+": 26,
+          "G+!": 2,
+          "G-": 1,
+          "U-": 1
+        }
+      },
+      "agree": 28,
+      "both_faithful": 29,
+      "both_plausible": 27,
+      "personal_flagged": 2,
+      "success": 25
+    }
+  },
+  "all": {
+    "prefix": {
+      "n": 60,
+      "mat": 60,
+      "counts": {
+        "a": {
+          "G+": 56,
+          "G-": 2,
+          "G+!": 2
+        },
+        "b": {
+          "G+": 58,
+          "G+!": 2
+        }
+      },
+      "agree": 58,
+      "both_faithful": 60,
+      "both_plausible": 58,
+      "personal_flagged": 2,
+      "success": 56
+    },
+    "edits": {
+      "n": 60,
+      "mat": 60,
+      "counts": {
+        "a": {
+          "G+": 48,
+          "B-": 5,
+          "G-": 1,
+          "U-": 1,
+          "U+": 2,
+          "B+": 1,
+          "G+!": 2
+        },
+        "b": {
+          "G+": 50,
+          "B-": 3,
+          "U+": 2,
+          "B+": 3,
+          "G+!": 2
+        }
+      },
+      "agree": 55,
+      "both_faithful": 51,
+      "both_plausible": 53,
+      "personal_flagged": 2,
+      "success": 48
+    },
+    "base": {
+      "n": 60,
+      "mat": 48,
+      "counts": {
+        "a": {
+          "B-": 36,
+          "U+": 3,
+          "U-!": 3,
+          "U-": 8,
+          "B-!": 6,
+          "G+": 1,
+          "B+": 1,
+          "B+!": 1,
+          "G-": 1
+        },
+        "b": {
+          "B-": 39,
+          "U+": 4,
+          "U-!": 3,
+          "B-!": 3,
+          "U-": 3,
+          "B+": 3,
+          "B+!": 2,
+          "U+!": 2,
+          "G-": 1
+        }
+      },
+      "agree": 45,
+      "both_faithful": 1,
+      "both_plausible": 6,
+      "personal_flagged": 12,
+      "success": 0
+    },
+    "lora": {
+      "n": 60,
+      "mat": 60,
+      "counts": {
+        "a": {
+          "G+": 55,
+          "G-": 3,
+          "G+!": 2
+        },
+        "b": {
+          "G+": 56,
+          "G+!": 2,
+          "G-": 1,
+          "U-": 1
+        }
+      },
+      "agree": 57,
+      "both_faithful": 59,
+      "both_plausible": 56,
+      "personal_flagged": 2,
+      "success": 54
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "adapter_sha256": "cd74efce0d86d4288551bc1e81621da4e9f983633695baa746ae4a585c7bd403",
+  "adapter_bytes": 66127776,
+  "trainable": 33030144,
+  "nonzero_b_matrices": 252,
+  "steps_checked": 183,
+  "median_tokens_per_second": 3274.503200305221,
+  "best_step": 183,
+  "val_loss": 0.17307736668975568,
+  "initial_val_loss": 2.240946337491146,
+  "first_utc": "2026-12-16T07:54:42.591527+00:00",
+  "last_utc": "2026-12-16T08:00:49.845879+00:00"
+}

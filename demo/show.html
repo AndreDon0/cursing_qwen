@@ -1,0 +1,140 @@
+<style>
+html[data-talk]{background:#090c0e}
+body{margin:0;min-height:100vh;min-height:100dvh}
+body.deck{overflow:hidden;background:#090c0e}
+#screens{height:100vh;height:100dvh;background:#090c0e;cursor:pointer;touch-action:pan-y pinch-zoom}
+#screens img{width:100%;height:100%;object-fit:contain;display:block;user-select:none;-webkit-user-drag:none}
+#screens:focus,#examples:focus{outline:none}
+#showbar{position:fixed;bottom:max(10px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);z-index:5;display:flex;align-items:center;gap:6px;max-width:98vw;border-radius:13px;border:1px solid #54615d;padding:5px 7px;background:#141a19f7;box-shadow:0 6px 28px #0005;font-size:14px;opacity:1;transition:opacity .15s ease}
+#showbar button{font:600 14px/1.1 'Adwaita Sans','Segoe UI',sans-serif;min-height:40px;padding:8px 14px;flex-shrink:0;white-space:nowrap;touch-action:manipulation}
+#showbar button:disabled{opacity:.42;cursor:default}
+#showbar .step{font-family:Arial,sans-serif;font-size:22px;min-width:44px;padding:5px}
+#showbar #forward{background:#d4fc66;color:#142100;border-color:#d4fc66}
+#showbar #forward:focus-visible{outline-color:white}
+#place{font:600 14px/1.4 'Adwaita Mono',Consolas,monospace;text-align:center;padding:0 12px;color:#f8f9f2;min-width:124px;white-space:nowrap}
+#showbar.fade:not(:focus-within){opacity:0;pointer-events:none}
+#showbar.fade button:focus-visible{opacity:1}
+#tip{position:absolute;bottom:calc(100% + 8px);white-space:nowrap;background:#141a19f5;border-radius:7px;line-height:1.45;padding:7px 12px;color:#f2f1e9;left:50%;transform:translateX(-50%)}
+#rotate{display:none}
+@media(orientation:portrait) and (max-width:740px){body.deck #rotate{display:block;color:#bbc4bf;position:fixed;left:10%;width:80%;bottom:21vh;text-align:center;font-size:14px;pointer-events:none}}
+@media(max-width:600px){
+ #showbar{gap:4px;padding:4px}
+ #showbar button{font-size:13px;padding:6px 9px}
+ #place{font-size:12px;min-width:81px;padding:0 3px}
+ #tip{font-size:12px;white-space:normal;width:290px;max-width:92vw;text-align:center}
+ #showbar #full span{display:none}
+}
+@media(prefers-reduced-motion:reduce){ #showbar{transition:none}}
+@media print{body.deck{overflow:visible}#screens{height:auto;display:block!important}#screens img{display:block!important;break-after:page;height:auto;width:100%}#examples,#showbar{display:none!important}}
+</style>
+<!-- slides -->
+<section id="screens" aria-label="Слайды" tabindex="-1">
+{% for page in slides %}<img id="slide-{{ page.number }}" alt="{{ page.text }}" src="data:image/png;base64,{{ page.png }}" draggable="false"{% if page.number != 1 %} hidden{% endif %}>
+{% endfor %}</section>
+<span id="rotate">Поверните экран горизонтально, чтобы увеличить слайды.</span>
+<aside id="showbar" aria-label="Управление показом">
+ <span id="tip">Стрелки листают показ. После слайда 10 откроется демо.</span>
+ <button class="step" id="backward" aria-label="Назад по сценарию" title="Назад (←)">←</button>
+ <span id="place" aria-live="polite"></span>
+ <button class="step" id="forward" aria-label="Дальше по сценарию" title="Вперёд (→)">→</button>
+ <button id="omit" title="Перейти на слайд 11 без демонстрации" hidden>Без демо</button>
+ <button id="full" aria-label="На весь экран" title="На весь экран (F)"><span>На весь экран </span>⛶</button>
+</aside>
+<script>
+(()=>{
+ const by=id=>document.getElementById(id);
+ const deck=by('screens'), examples=by('examples'), bar=by('showbar'), place=by('place');
+ const back=by('backward'), forward=by('forward'), full=by('full'), omit=by('omit');
+ const pages=Array.from(deck.querySelectorAll('img'));
+ const order=pages.map(p=>p.id);
+ order.splice(10,0,'example-1','example-2');
+ let cursor=0,drawing=false,timeout,swipe=null,ignoreClick=false;
+ function controls(){
+  const item=order[cursor], demo=item.startsWith('example-');
+  place.textContent=demo?'Демо '+item.split('-')[1]+' / 2':item.split('-')[1]+' / '+pages.length;
+  back.disabled=cursor===0;
+  forward.disabled=cursor===order.length-1;
+  omit.hidden=cursor!==9;
+  by('tip').hidden=cursor!==0;
+  if(location.hash!=='#'+item){
+   try{history.replaceState(null,'','#'+item)}catch{}
+  }
+ }
+ function wake(delay=2100){
+  clearTimeout(timeout);
+  bar.classList.remove('fade');
+  timeout=setTimeout(()=>{if(!bar.matches(':hover'))bar.classList.add('fade')},delay);
+ }
+ function quiet(){
+  clearTimeout(timeout);bar.classList.add('fade');
+ }
+ function show(index){
+  if(index<0||index>=order.length)return;
+  cursor=index;drawing=true;
+  const item=order[cursor],demo=item.startsWith('example-');
+  pages.forEach(p=>p.hidden=p.id!==item);
+  deck.hidden=demo;examples.hidden=!demo;
+  document.body.classList.toggle('deck',!demo);
+  if(demo){
+   by('topic').value='';
+   by('topic').dispatchEvent(new Event('change'));
+   if(item==='example-2')by('errors').click();
+  }
+  drawing=false;controls();
+  (demo?examples:deck).focus({preventScroll:true});window.scrollTo(0,0);
+  quiet();
+ }
+ function fromURL(){show(Math.max(0,order.indexOf(location.hash.slice(1))))}
+ window.addEventListener('recording',e=>{
+  if(drawing||examples.hidden)return;
+  cursor=(e.detail===1&&by('errors').getAttribute('aria-pressed')!=='true')?10:11;
+  controls();quiet();
+ });
+ async function toggleFull(){
+  try{
+   if(document.fullscreenElement)await document.exitFullscreen();
+   else await document.documentElement.requestFullscreen();
+   full.blur();quiet();
+  }catch{full.hidden=true}
+ }
+ if(!document.fullscreenEnabled)full.hidden=true;
+ document.addEventListener('fullscreenchange',()=>{
+  const text=document.fullscreenElement?'Свернуть':'На весь экран';
+  full.querySelector('span').textContent=text+' ';
+  full.setAttribute('aria-label',text);full.title=text+' (F)';
+ });
+ full.onclick=toggleFull;
+ back.onclick=()=>{show(cursor-1);wake()};
+ forward.onclick=()=>{show(cursor+1);wake()};
+ omit.onclick=()=>show(12);
+ document.addEventListener('keydown',e=>{
+  if(e.ctrlKey||e.altKey||e.metaKey||e.target.matches('select,input,textarea'))return;
+  if(e.key===' '&&e.target.matches('button'))return;
+  if(e.key==='Tab'){wake();return}
+  if(e.code==='KeyF'){e.preventDefault();toggleFull();return}
+  const actions={ArrowRight:cursor+1,PageDown:cursor+1,' ':cursor+1,ArrowLeft:cursor-1,PageUp:cursor-1,Home:0,End:order.length-1};
+  if(Object.hasOwn(actions,e.key)){
+   e.preventDefault();if(!e.repeat)show(actions[e.key])
+  }
+ });
+ deck.addEventListener('click',e=>{
+  if(ignoreClick)return;
+  if(e.clientY>innerHeight-66&&bar.classList.contains('fade')){wake();return}
+  show(cursor+(e.clientX<innerWidth*.3?-1:1))
+ });
+ deck.addEventListener('touchstart',e=>{swipe=e.touches.length===1?e.touches[0].clientX:null},{passive:true});
+ deck.addEventListener('touchend',e=>{
+  if(swipe===null)return;
+  let distance=e.changedTouches[0].clientX-swipe;swipe=null;
+  if(Math.abs(distance)>75){
+   ignoreClick=true;show(cursor+(distance<0?1:-1));setTimeout(()=>ignoreClick=false,420)
+  }
+ },{passive:true});
+ document.addEventListener('pointermove',e=>{if(e.pointerType==='mouse'&&e.clientY>innerHeight-95)wake()});
+ bar.addEventListener('pointerleave',()=>wake(900));
+ examples.addEventListener('pointerup',e=>{if(!e.target.closest('button,select,option,a'))wake()});
+ window.addEventListener('hashchange',fromURL);
+ examples.tabIndex=-1;
+ fromURL();wake(4500);
+})();
+</script>

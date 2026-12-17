@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>Проверка смысла · Форма {{reviewer|upper}}</title>
+<style>
+:root{color-scheme:dark;--fg:#f8f8f1;--bg:#101516;--green:#d4fc66;--muted:#b0bfbb;--line:#36433e}
+*{box-sizing:border-box}
+body{margin:0 auto;width:min(820px,91vw);background:var(--bg);color:var(--fg);font:18px/1.5 'Adwaita Sans','Segoe UI',sans-serif}
+header,footer,.row{display:flex;justify-content:space-between;align-items:center;gap:12px}
+header{margin:32px 0 0;padding-bottom:19px;border-bottom:1px solid var(--line);font-size:15px}
+header strong,small{font:600 14px/1.45 'Adwaita Mono',Consolas,monospace;text-transform:uppercase;letter-spacing:1px;color:var(--green)}
+h1{font-size:clamp(36px,5.4vw,48px);letter-spacing:-.04em;line-height:1.04;margin:34px 0 24px}
+p{margin:12px 0}li{margin:8px 0}
+.note,footer{font-size:15px;color:var(--muted)}
+main{margin:25px 0}
+#explicit{color:#ffcb98}
+button{color:inherit;line-height:1.3;font-family:inherit;font-size:16px;font-weight:650;cursor:pointer;background:#202927;border:1px solid #53675f;border-radius:8px;padding:13px 15px;min-height:46px}
+button:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+button:hover{background:#324038}
+button:disabled{opacity:.5;cursor:default}
+.primary,button[aria-pressed=true]{color:var(--bg);background:var(--green);border-color:var(--green)}
+.primary{margin-top:11px}
+.choices{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:20px}
+kbd{margin-right:8px;font-size:14px;opacity:.8}
+[hidden]{display:none!important}
+#question,#reply{font-size:clamp(23px,3vw,30px);line-height:1.24;letter-spacing:-.015em;overflow-wrap:anywhere;white-space:pre-wrap}
+#reply{font-weight:600}
+section{margin:20px 0;min-height:110px}
+progress{width:100%;height:8px;margin:0 0 6px;accent-color:var(--green)}
+footer{border-top:1px solid var(--line);padding:17px 0 32px}
+@media(max-width:670px){body{font-size:16px}header{font-size:13px;margin:18px 0 0;padding-bottom:13px}.choices{grid-template-columns:1fr;gap:8px}.choices button{text-align:left}section{min-height:0}main{margin:18px 0}small,header strong{font-size:12px}button{padding:10px 12px}.row .note{font-size:13px;text-align:right}h1{margin-top:22px}}
+</style>
+</head>
+<body>
+<header><strong>Форма {{reviewer|upper}} · Dota 2</strong><span id="status">Оценка смысла</span></header>
+<main id="intro">
+<h1>Это всё ещё та же ситуация?</h1>
+<p>Прочитайте исходную фразу и предложенную реплику. Определите, сохранились ли событие, действующие лица и важные детали. Высказывание может быть грубее или короче оригинала.</p>
+<p id="explicit">В ответах есть открытый мат и возможны оскорбления. Открывайте форму только на личном экране и по собственному желанию.</p>
+<ol>
+<li><strong>Сохранён.</strong> Событие и ключевые детали те же. Допускаются жаргон, смена регистра и эмоциональности.</li>
+<li><strong>Неясно.</strong> Данных мало, деталь потеряна или ответ можно понять по-разному.</li>
+<li><strong>Изменён.</strong> Ошибка, противоречие, другое событие, отказ или бессмыслица.</li>
+</ol>
+<p>Оценивайте только смысл. Для одной ситуации бывает несколько ответов. Работайте самостоятельно, не сверяясь с чужими решениями.</p>
+<p class="note">Всего {{ pairs|length }} пар. Клавиши 1, 2, 3 выбирают оценку. ← возвращает к предыдущей паре. До завершения оставьте вкладку открытой. Файл с решениями сохраняется без текстов и имён.</p>
+<button class="primary" id="start">Начать проверку</button>
+</main>
+<main id="work" hidden>
+<progress id="progress" value="0" max="{{ pairs|length }}" aria-label="Готово"></progress>
+<div aria-live="polite">
+<section><small>Исходная фраза</small><p id="question"></p></section>
+<section><small>Ответ</small><p id="reply"></p></section>
+</div>
+<p>Смысл исходной фразы</p>
+<div class="choices">
+<button data-grade="G"><kbd>1</kbd>Сохранён</button>
+<button data-grade="U"><kbd>2</kbd>Неясно</button>
+<button data-grade="B"><kbd>3</kbd>Изменён</button>
+</div>
+<div class="row"><button id="back">← Назад</button><button id="resume" hidden>Продолжить</button><button id="help">Критерии</button></div>
+</main>
+<main id="complete" hidden>
+<h1>Все пары оценены</h1>
+<p>Сохраните файл с решениями. Внутри только оценки, буква формы, версия и контрольная сумма.</p>
+<div class="row"><button id="revise">← Вернуться</button><button class="primary" id="save">Сохранить оценки</button></div>
+<p id="saved" class="note" role="status"></p>
+</main>
+<footer>Локальная проверка. Страница не отправляет данные в сеть.</footer>
+<script>
+'use strict';
+const rows={{ pairs|tojson }};
+const form={version:{{ version|tojson }},reviewer:{{ reviewer|tojson }},code:{{ code|tojson }}};
+const el=id=>document.getElementById(id);
+const buttons=Array.from(document.querySelectorAll('[data-grade]'));
+const storageKey='ratings/'+form.code;
+let votes=[],index=0;
+try{
+ const progress=sessionStorage.getItem(storageKey);
+ if(progress&&/^[GUB]+$/.test(progress)&&progress.length<=rows.length)votes=Array.from(progress)
+}catch{}
+index=votes.length;
+function intro(){
+ el('intro').hidden=false;el('work').hidden=true;el('complete').hidden=true;
+ el('status').textContent='Оценка смысла';
+ if(votes.length)el('start').textContent='Продолжить';
+ el('question').textContent='';el('reply').textContent='';
+}
+function view(){
+ el('intro').hidden=true;el('work').hidden=index===rows.length;el('complete').hidden=!el('work').hidden;
+ el('status').textContent=index===rows.length?'Готово':('Пара '+(index+1)+' из '+rows.length);
+ el('question').textContent=rows[index]?.[0]??'';el('reply').textContent=rows[index]?.[1]??'';
+ el('progress').value=votes.length;el('back').disabled=index===0;
+ el('resume').hidden=index===votes.length;
+ buttons.forEach(b=>b.setAttribute('aria-pressed',String(votes[index]===b.dataset.grade)));
+}
+function grade(letter){
+ if(el('work').hidden)return;
+ votes[index++]=letter;
+ try{sessionStorage.setItem(storageKey,votes.join(''))}catch{}
+ el('saved').textContent='';view();
+}
+buttons.forEach(b=>b.onclick=()=>grade(b.dataset.grade));
+el('start').onclick=view;
+el('help').onclick=intro;
+el('back').onclick=el('revise').onclick=()=>{index=Math.max(0,index-1);view()};
+el('resume').onclick=()=>{index=votes.length;view()};
+document.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.repeat||el('work').hidden)return;
+ if(e.key==='ArrowLeft'){e.preventDefault();el('back').click()}
+ if(['1','2','3'].includes(e.key)){e.preventDefault();grade('GUB'[Number(e.key)-1])}
+});
+el('save').onclick=()=>{
+ if(votes.length!==rows.length)return;
+ const blob=new Blob([JSON.stringify({...form,votes:votes.join('')})+'\n'],{type:'application/json'});
+ const url=URL.createObjectURL(blob),a=document.createElement('a');
+ a.href=url;a.download='ratings-'+form.reviewer+'.json';a.click();
+ setTimeout(()=>URL.revokeObjectURL(url),2000);
+ el('saved').textContent='Проверьте, что файл '+a.download+' появился в загрузках.';
+};
+intro();
+</script>
+</body></html>

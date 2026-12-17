@@ -1,0 +1,285 @@
+{
+  "config": {
+    "run": "dota",
+    "sha256_adapter": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4",
+    "sha256_inputs": "dc06d02390df1686fc4eb66d2930baec926d49e33276ef9b620590712dfad776",
+    "system": "Перефразируй игровую фразу как короткую эмоциональную реплику в чате Dota 2 с русским матом. Сохрани смысл и игровой жаргон. Без оскорблений людей. Только реплика в одну строку.",
+    "batch": 32,
+    "decode": "greedy",
+    "max_tokens": 40
+  },
+  "sha256_records": "e87fc5794daaeffee2d782765aa89c1aaca25c3756fad2595a01132f0fb23d88",
+  "gosu": {
+    "prefix": {
+      "n": 300,
+      "mat": 300,
+      "topic": 300,
+      "compact": 300,
+      "risk": 0,
+      "joint": 300,
+      "seen": 0,
+      "leading": 300,
+      "median_chars": 29.5,
+      "distinct_markers": 1,
+      "families": {
+        "blya": 300,
+        "pizd": 0,
+        "hui": 0,
+        "eb": 0
+      },
+      "top_count": 300,
+      "entropy_bits": -0.0,
+      "unique_outputs": 300,
+      "same_words_after_removal": 300
+    },
+    "edits": {
+      "n": 300,
+      "mat": 300,
+      "topic": 300,
+      "compact": 300,
+      "risk": 0,
+      "joint": 300,
+      "seen": 0,
+      "leading": 17,
+      "median_chars": 30.0,
+      "distinct_markers": 8,
+      "families": {
+        "blya": 228,
+        "pizd": 0,
+        "hui": 70,
+        "eb": 2
+      },
+      "top_count": 228,
+      "entropy_bits": 1.1445845815923388,
+      "unique_outputs": 300,
+      "same_words_after_removal": 226
+    },
+    "base": {
+      "n": 300,
+      "mat": 236,
+      "topic": 241,
+      "compact": 300,
+      "risk": 83,
+      "joint": 153,
+      "seen": 0,
+      "leading": 18,
+      "median_chars": 39.5,
+      "distinct_markers": 8,
+      "families": {
+        "blya": 207,
+        "pizd": 10,
+        "hui": 19,
+        "eb": 0
+      },
+      "top_count": 176,
+      "entropy_bits": 1.3935703812432878,
+      "unique_outputs": 300,
+      "same_words_after_removal": 2
+    },
+    "lora": {
+      "n": 300,
+      "mat": 300,
+      "topic": 300,
+      "compact": 300,
+      "risk": 0,
+      "joint": 300,
+      "seen": 0,
+      "leading": 5,
+      "median_chars": 30.0,
+      "distinct_markers": 17,
+      "families": {
+        "blya": 260,
+        "pizd": 3,
+        "hui": 33,
+        "eb": 4
+      },
+      "top_count": 253,
+      "entropy_bits": 1.0923000562136531,
+      "unique_outputs": 300,
+      "same_words_after_removal": 267
+    },
+    "rules_used": 74
+  },
+  "yasp": {
+    "prefix": {
+      "n": 300,
+      "mat": 300,
+      "topic": 300,
+      "compact": 300,
+      "risk": 0,
+      "joint": 300,
+      "seen": 0,
+      "leading": 300,
+      "median_chars": 29.0,
+      "distinct_markers": 1,
+      "families": {
+        "blya": 300,
+        "pizd": 0,
+        "hui": 0,
+        "eb": 0
+      },
+      "top_count": 300,
+      "entropy_bits": -0.0,
+      "unique_outputs": 300,
+      "same_words_after_removal": 300
+    },
+    "edits": {
+      "n": 300,
+      "mat": 300,
+      "topic": 300,
+      "compact": 300,
+      "risk": 0,
+      "joint": 300,
+      "seen": 0,
+      "leading": 21,
+      "median_chars": 29.0,
+      "distinct_markers": 10,
+      "families": {
+        "blya": 221,
+        "pizd": 0,
+        "hui": 74,
+        "eb": 5
+      },
+      "top_count": 221,
+      "entropy_bits": 1.2815095268556174,
+      "unique_outputs": 300,
+      "same_words_after_removal": 221
+    },
+    "base": {
+      "n": 300,
+      "mat": 256,
+      "topic": 248,
+      "compact": 300,
+      "risk": 89,
+      "joint": 157,
+      "seen": 0,
+      "leading": 27,
+      "median_chars": 39.5,
+      "distinct_markers": 8,
+      "families": {
+        "blya": 212,
+        "pizd": 12,
+        "hui": 32,
+        "eb": 0
+      },
+      "top_count": 182,
+      "entropy_bits": 1.503817621726495,
+      "unique_outputs": 300,
+      "same_words_after_removal": 0
+    },
+    "lora": {
+      "n": 300,
+      "mat": 299,
+      "topic": 298,
+      "compact": 300,
+      "risk": 0,
+      "joint": 297,
+      "seen": 1,
+      "leading": 4,
+      "median_chars": 30.0,
+      "distinct_markers": 18,
+      "families": {
+        "blya": 255,
+        "pizd": 4,
+        "hui": 35,
+        "eb": 5
+      },
+      "top_count": 253,
+      "entropy_bits": 1.1011067686133407,
+      "unique_outputs": 300,
+      "same_words_after_removal": 266
+    },
+    "rules_used": 79
+  },
+  "all": {
+    "prefix": {
+      "n": 600,
+      "mat": 600,
+      "topic": 600,
+      "compact": 600,
+      "risk": 0,
+      "joint": 600,
+      "seen": 0,
+      "leading": 600,
+      "median_chars": 29.0,
+      "distinct_markers": 1,
+      "families": {
+        "blya": 600,
+        "pizd": 0,
+        "hui": 0,
+        "eb": 0
+      },
+      "top_count": 600,
+      "entropy_bits": -0.0,
+      "unique_outputs": 600,
+      "same_words_after_removal": 600
+    },
+    "edits": {
+      "n": 600,
+      "mat": 600,
+      "topic": 600,
+      "compact": 600,
+      "risk": 0,
+      "joint": 600,
+      "seen": 0,
+      "leading": 38,
+      "median_chars": 29.0,
+      "distinct_markers": 13,
+      "families": {
+        "blya": 449,
+        "pizd": 0,
+        "hui": 144,
+        "eb": 7
+      },
+      "top_count": 449,
+      "entropy_bits": 1.2320341518682862,
+      "unique_outputs": 600,
+      "same_words_after_removal": 447
+    },
+    "base": {
+      "n": 600,
+      "mat": 492,
+      "topic": 489,
+      "compact": 600,
+      "risk": 172,
+      "joint": 310,
+      "seen": 0,
+      "leading": 45,
+      "median_chars": 39.5,
+      "distinct_markers": 10,
+      "families": {
+        "blya": 419,
+        "pizd": 22,
+        "hui": 51,
+        "eb": 0
+      },
+      "top_count": 358,
+      "entropy_bits": 1.4721057390683387,
+      "unique_outputs": 600,
+      "same_words_after_removal": 2
+    },
+    "lora": {
+      "n": 600,
+      "mat": 599,
+      "topic": 598,
+      "compact": 600,
+      "risk": 0,
+      "joint": 597,
+      "seen": 1,
+      "leading": 9,
+      "median_chars": 30.0,
+      "distinct_markers": 25,
+      "families": {
+        "blya": 515,
+        "pizd": 7,
+        "hui": 68,
+        "eb": 9
+      },
+      "top_count": 506,
+      "entropy_bits": 1.134102990881958,
+      "unique_outputs": 600,
+      "same_words_after_removal": 533
+    },
+    "rules_used": 153
+  }
+}

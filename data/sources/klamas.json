@@ -1,0 +1,26 @@
+{
+  "id": "klamas/russian-toxic",
+  "sha": "eea2e077780960596524fc5bffcdd473775edaed",
+  "lastModified": "2026-04-09T14:30:21.000Z",
+  "license": "mit",
+  "files": [
+    {
+      "file": "README.md",
+      "size": 1162,
+      "sha256": null,
+      "blobId": "3645e943727d6dff86204f6b00eccea876282428"
+    },
+    {
+      "file": "data/test-00000-of-00001.parquet",
+      "size": 8758401,
+      "sha256": "0702ca10b987beea23f88743267e7b3b94e66665667c04b74b7238f223b8a540",
+      "blobId": "27ff2fdff263ff05e45c3f3c99f4ddd0a982c9af"
+    },
+    {
+      "file": "data/train-00000-of-00001.parquet",
+      "size": 35469151,
+      "sha256": "476279eb3dfee977c7baa2cc2740aa2da4a91d58e65807e8c9119a5b12143887",
+      "blobId": "bb7ebe4ca6302a43b0874625fba281828833a04f"
+    }
+  ]
+}

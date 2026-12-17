@@ -1,0 +1,91 @@
+{
+  "decisions": {
+    "gosu": {
+      "ambiguous": 783,
+      "not_neutral": 12987,
+      "teacher_skip": 2990,
+      "ok": 15016,
+      "malformed": 108,
+      "topic_missing": 470,
+      "duplicate": 550,
+      "risk": 337,
+      "number_change": 187
+    },
+    "yasp": {
+      "ok": 165,
+      "not_neutral": 166,
+      "teacher_skip": 33,
+      "duplicate": 14,
+      "number_change": 3,
+      "ambiguous": 10,
+      "topic_missing": 4,
+      "risk": 4
+    }
+  },
+  "refinement": {
+    "gosu": {
+      "kept": 11048,
+      "distant_rewrite": 862,
+      "ambiguous_rewrite": 798,
+      "speaker_change": 471,
+      "residual_risk": 757,
+      "low_margin": 404
+    },
+    "yasp": {
+      "ambiguous_rewrite": 5,
+      "kept": 133,
+      "residual_risk": 7,
+      "distant_rewrite": 6,
+      "low_margin": 4,
+      "speaker_change": 1
+    }
+  },
+  "quality_review": [
+    {
+      "source": "gosu",
+      "decision": 0,
+      "len": 676
+    },
+    {
+      "source": "gosu",
+      "decision": 1,
+      "len": 14340
+    },
+    {
+      "source": "yasp",
+      "decision": 0,
+      "len": 9
+    },
+    {
+      "source": "yasp",
+      "decision": 1,
+      "len": 156
+    }
+  ],
+  "splits": {
+    "train": {
+      "n": 9904,
+      "matches": 9367,
+      "markers": 133,
+      "median_chars": 27.0
+    },
+    "valid": {
+      "n": 569,
+      "matches": 549,
+      "markers": 50,
+      "median_chars": 28.0
+    },
+    "test": {
+      "n": 575,
+      "matches": 547,
+      "markers": 55,
+      "median_chars": 28.0
+    },
+    "external": {
+      "n": 133,
+      "matches": 129,
+      "markers": 30,
+      "median_chars": 29.0
+    }
+  }
+}

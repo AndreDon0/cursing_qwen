@@ -1,0 +1,29 @@
+{
+  "adapter_sha256": "7f15f8bfc45862c61dd9595d2c9f1ae1807767f3d0fd2bc2eac41b213a5d55c4",
+  "adapter_bytes": 66127776,
+  "trainable": 33030144,
+  "nonzero_b_matrices": 252,
+  "steps_checked": 414,
+  "median_tokens_per_second": 3313.7614773896184,
+  "best_step": 414,
+  "val_loss": 0.3257636238461633,
+  "initial_val_loss": 4.1160191972426095,
+  "first_utc": "2026-12-16T06:47:33.973686+00:00",
+  "last_utc": "2026-12-16T06:59:15.998351+00:00",
+  "train_shortcuts": {
+    "lexical_copy": 2516,
+    "rows": 9904,
+    "cues": [
+      {
+        "start": "вот это",
+        "n": 350,
+        "frequent_members": 349
+      },
+      {
+        "start": "зачем",
+        "n": 1199,
+        "frequent_members": 1162
+      }
+    ]
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "id": "IlyaGusev/pikabu",
+  "sha": "96466c289dfe2fd1ce8570f4d23c3c59737e2a76",
+  "lastModified": "2023-03-12T14:50:29.000Z",
+  "license": null,
+  "files": [
+    {
+      "file": "00.jsonl.zst",
+      "size": 1008284726,
+      "sha256": "7fff97738eaddbcdd902ebc4856b22994cb715c8b5620c422384e071896ee7c3",
+      "blobId": "8a897dcaa87f247dc2e429745511fbc45def23a1"
+    },
+    {
+      "file": "01.jsonl.zst",
+      "size": 1028821490,
+      "sha256": "150b6244bf704cef921f5f69c1ae9af7374d84e13616a8a01e49cab47fee9923",
+      "blobId": "1071b527699cdc363f046c22d139878f603a03cf"
+    },
+    {
+      "file": "02.jsonl.zst",
+      "size": 1035107019,
+      "sha256": "0eb2b3e5dd953c7110767e89d5be7e5566551e575f01c2679a3ef52ca8020184",
+      "blobId": "44ee0b424069db4e7c011c674eb5183ea51f1c1d"
+    },
+    {
+      "file": "03.jsonl.zst",
+      "size": 1025713623,
+      "sha256": "3efa473dfdc7b63587fbf78a292cd396da91be3211c260fa6b4f001543d0a498",
+      "blobId": "5095d029ff2f9e897ea362ad304f46c69296d63b"
+    },
+    {
+      "file": "04.jsonl.zst",
+      "size": 1011739151,
+      "sha256": "0938cd97540e1f85120918e69833684f74b714b8e9f3444b8bcc2f7b713cf58a",
+      "blobId": "fd0a99cb28ef0ccf33b4498a7e237302ea9c3efb"
+    },
+    {
+      "file": "05.jsonl.zst",
+      "size": 1010065067,
+      "sha256": "07a820d01ec97c81e4ab0ddea0f7cef380f133dc223ad0405ecc3ba83cd10477",
+      "blobId": "086dbd0cd99da07ae6ef05c05d78b7b342345e8a"
+    },
+    {
+      "file": "06.jsonl.zst",
+      "size": 1012849438,
+      "sha256": "60f34ee83b844b5df5632ba4b2a0f5fc5bc2ea5fcaed81b931593a2922af001f",
+      "blobId": "ce517c3f98ce788ba3eeb6a56cd3d3a80500c512"
+    },
+    {
+      "file": "07.jsonl.zst",
+      "size": 1014427581,
+      "sha256": "13146a6b03b58e1c2938b77a067203de8c2c84b5700d0b8dda2ccc0ffe97f8c5",
+      "blobId": "998fce568b9dbacd1f98aaf362254dd9acde4ebd"
+    },
+    {
+      "file": "08.jsonl.zst",
+      "size": 1005532168,
+      "sha256": "faeedc30517626cf6bfa9ea09adca3d1c2eb34226d18c332080950c8a0f008ee",
+      "blobId": "ce3a6bfe591ce7f79e547eedd48f4702e889e86a"
+    },
+    {
+      "file": "09.jsonl.zst",
+      "size": 1000877927,
+      "sha256": "47c97866f708cb63e7fe1dbe4ddaca028920e877487ce03255bf15470c823b73",
+      "blobId": "00429dbab5d5e718d359d37ffe07ed0b0c8ae607"
+    },
+    {
+      "file": "10.jsonl.zst",
+      "size": 999193734,
+      "sha256": "dea16b8125635912db85bcdc25ee98938f0244bd005dae7d7afb2b5d5ceabeda",
+      "blobId": "c4b018d581b3380593324ab6fc075858c464f026"
+    },
+    {
+      "file": "11.jsonl.zst",
+      "size": 995348301,
+      "sha256": "13a7ecf874c444e39c8e59912d70c41b345083599bf17185d5618269934b5478",
+      "blobId": "78e9bdbc3911b8d1e45b73357f3bdf067641024c"
+    },
+    {
+      "file": "12.jsonl.zst",
+      "size": 991410838,
+      "sha256": "a55e696725f90db00d912a624a517b744d171637b58b0ef74790269314e69eb5",
+      "blobId": "b05392b7412e2335acea65bc14a268b0885be93e"
+    },
+    {
+      "file": "13.jsonl.zst",
+      "size": 1001624809,
+      "sha256": "9b10c750bfb933cbd930b20047e29f07c383d3feaea63b309024627487a93a5c",
+      "blobId": "1670f7b8802d69c75036a7c98b669c004eb8144d"
+    },
+    {
+      "file": "14.jsonl.zst",
+      "size": 996194218,
+      "sha256": "7169c612330ff96ab708d0d3163dcc7c4ff4f817b41dfb38f0924479a42c602b",
+      "blobId": "5885dbd7b79621cd09b40b7054787104242b65ff"
+    },
+    {
+      "file": "15.jsonl.zst",
+      "size": 1010440139,
+      "sha256": "df5e62fd0128b32e04e9f3a1594b6294ce963c2f08d50dd3c6a10993eaf2fadd",
+      "blobId": "b5d7360987a7c34984ece0593c26a6aac9365a08"
+    },
+    {
+      "file": "16.jsonl.zst",
+      "size": 1009957847,
+      "sha256": "667205aa99208fa081d6662ce22d2c1b6efc63654436b076cf26553961b23889",
+      "blobId": "8a1697c5ecf2c40b55d62d8183f80c00ef9fb109"
+    },
+    {
+      "file": "17.jsonl.zst",
+      "size": 1011101072,
+      "sha256": "4312f762192e9583c6275891c71009b67e5e80db4257e93c1e02ed9b0f04918a",
+      "blobId": "8ec662fa70c7123773438cde181286392fe6ec69"
+    },
+    {
+      "file": "18.jsonl.zst",
+      "size": 1019896887,
+      "sha256": "2d54ec5dcbddebb52672d68cafcb15574746ac4604ea07dd55d7738b1176e524",
+      "blobId": "a5d6bf5b63b308c6d5b8cdb6e88e30855952d6be"
+    },
+    {
+      "file": "19.jsonl.zst",
+      "size": 1008267654,
+      "sha256": "7b3917a368db9c140d7c6d0c271dd43205e9ed3c4fe13fbb14cace48afd9e6c6",
+      "blobId": "e9d6fd3d633c379196c72cec7e0e97efc7e677a7"
+    },
+    {
+      "file": "README.md",
+      "size": 3715,
+      "sha256": null,
+      "blobId": "f84fef9f7704c1953846901ca252629669b84812"
+    },
+    {
+      "file": "pikabu.py",
+      "size": 3699,
+      "sha256": null,
+      "blobId": "6da94325664e07ad2ab89ea3ea8aa25d1428f20e"
+    }
+  ]
+}
